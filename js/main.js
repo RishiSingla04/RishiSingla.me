@@ -134,9 +134,6 @@
 
         const sections = document.querySelectorAll(".target-section");
 
-        // Add an event listener listening for scroll
-        window.addEventListener("scroll", navHighlight);
-
         function navHighlight() {
         
             // Get current scroll position
@@ -145,10 +142,22 @@
             // Loop through sections to get height(including padding and border), 
             // top and ID values for each
             sections.forEach(function(current) {
-                const sectionHeight = current.offsetHeight;
-                const sectionTop = current.offsetTop - 50;
+                const rect = current.getBoundingClientRect();
+                const sectionHeight = rect.height;
+                const sectionTop = rect.top + window.pageYOffset - 50;
                 const sectionId = current.getAttribute("id");
-            
+
+                if (!sectionId) {
+                    return;
+                }
+
+                const navLink = document.querySelector('.s-header__nav a[href="#' + sectionId + '"]')
+                    || document.querySelector('.s-header__nav a[href*="#' + sectionId + '"]');
+
+                if (!navLink || !navLink.parentNode) {
+                    return;
+                }
+
                /* If our current scroll position enters the space where current section 
                 * on screen is, add .current class to parent element(li) of the thecorresponding 
                 * navigation link, else remove it. To know which link is active, we use 
@@ -156,12 +165,15 @@
                 * an selector
                 */
                 if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-                    document.querySelector(".s-header__nav a[href*=" + sectionId + "]").parentNode.classList.add("current");
+                    navLink.parentNode.classList.add("current");
                 } else {
-                    document.querySelector(".s-header__nav a[href*=" + sectionId + "]").parentNode.classList.remove("current");
+                    navLink.parentNode.classList.remove("current");
                 }
             });
         }
+
+        window.addEventListener("scroll", navHighlight);
+        navHighlight();
 
     }; // end ssScrollSpy
 
