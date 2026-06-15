@@ -1,0 +1,25 @@
+<svg width="760" height="520" viewBox="0 0 760 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Hotel booking application preview</title>
+  <desc id="desc">A stylized hotel booking dashboard with filters, booking cards, and database-oriented metrics.</desc>
+  <rect width="760" height="520" fill="#FFE3BF"/>
+  <rect x="54" y="62" width="652" height="396" fill="#FFFFFF" stroke="#18201F" stroke-width="3"/>
+  <rect x="54" y="62" width="164" height="396" fill="#18201F"/>
+  <rect x="84" y="100" width="78" height="12" fill="#F0B842"/>
+  <rect x="84" y="150" width="92" height="10" fill="#B8E3D5"/>
+  <rect x="84" y="186" width="72" height="10" fill="#FFFFFF"/>
+  <rect x="84" y="222" width="104" height="10" fill="#FFFFFF"/>
+  <rect x="256" y="102" width="192" height="22" fill="#18201F"/>
+  <rect x="256" y="154" width="400" height="58" fill="#F7F8F3" stroke="#DCE5DE" stroke-width="2"/>
+  <rect x="282" y="177" width="84" height="12" fill="#0D776D"/>
+  <rect x="410" y="177" width="72" height="12" fill="#596261"/>
+  <rect x="528" y="171" width="88" height="24" fill="#EC684A"/>
+  <rect x="256" y="250" width="120" height="142" fill="#D9EEE7" stroke="#18201F" stroke-width="2"/>
+  <rect x="406" y="250" width="120" height="142" fill="#FFFFFF" stroke="#18201F" stroke-width="2"/>
+  <rect x="556" y="250" width="100" height="142" fill="#F0B842" stroke="#18201F" stroke-width="2"/>
+  <rect x="280" y="282" width="58" height="10" fill="#18201F"/>
+  <rect x="280" y="314" width="72" height="10" fill="#596261"/>
+  <rect x="430" y="282" width="58" height="10" fill="#18201F"/>
+  <rect x="430" y="314" width="72" height="10" fill="#596261"/>
+  <rect x="580" y="282" width="48" height="10" fill="#18201F"/>
+  <path d="M276 418C306 386 338 388 366 418C398 450 428 448 456 418C486 386 518 388 546 418C576 450 606 448 634 418" stroke="#0D776D" stroke-width="7"/>
+</svg>

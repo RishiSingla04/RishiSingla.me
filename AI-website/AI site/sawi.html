@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SAWI case study — Rishi Singla's UX/UI design process for the Spectrum Auctions Website Improvement project at ISED."
+    />
+    <title>SAWI Case Study · Rishi Singla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body data-mode="design">
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient-orb"></div>
+      <div class="ambient-orb"></div>
+      <div class="ambient-orb"></div>
+      <div class="ambient-grid"></div>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a class="nav-brand" href="index.html" aria-label="Rishi Singla home">
+          <span class="nav-mark">RS</span>
+          <span>Rishi Singla</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html#about">About</a>
+          <a href="index.html#work">Work</a>
+          <a href="index.html#experience">Experience</a>
+          <a aria-current="page" href="sawi.html">SAWI</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-ghost btn-sm" href="../assets/Rishi-Singla-Resume.pdf">Resume</a>
+          <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mobile-menu" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="#problem">Problem</a>
+      <a href="#process">Process</a>
+      <a href="#artifacts">Artifacts</a>
+      <a href="#impact">Impact</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="main">
+      <!-- Case Hero -->
+      <section class="case-hero">
+        <div class="container">
+          <div class="case-hero-inner">
+            <p class="eyebrow reveal">Spectrum Auctions Website Improvement</p>
+            <h1 class="reveal reveal-delay-1">SAWI,<br /><em>simplified.</em></h1>
+            <p class="hero-lead reveal reveal-delay-2">
+              A government website modernization project at ISED. Stakeholder research, legacy document review,
+              prototype design, HTML exploration, usability testing, and accessibility thinking — from friction
+              to a cleaner path forward.
+            </p>
+            <div class="hero-actions reveal reveal-delay-3">
+              <a class="btn btn-primary" href="#process">Explore the process</a>
+              <a class="btn btn-ghost" href="index.html">← Back to portfolio</a>
+            </div>
+
+            <div class="case-meta reveal reveal-delay-4">
+              <button type="button" class="case-meta-item active" data-case-stat="role">
+                <span>Role</span>
+                <strong>UX/UI Designer</strong>
+              </button>
+              <button type="button" class="case-meta-item" data-case-stat="scope">
+                <span>Scope</span>
+                <strong>Research → Prototype</strong>
+              </button>
+              <button type="button" class="case-meta-item" data-case-stat="tools">
+                <span>Tools</span>
+                <strong>Figma + HTML</strong>
+              </button>
+              <button type="button" class="case-meta-item" data-case-stat="signal">
+                <span>Signal</span>
+                <strong>20 test users</strong>
+              </button>
+            </div>
+
+            <div class="case-lens reveal" data-stat-output>
+              Role: UX/UI Designer at ISED — translating stakeholder needs into research-backed interface directions for a federal website modernization.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stage Visual -->
+      <section class="case-stage">
+        <div class="container reveal">
+          <div class="case-stage-frame">
+            <img
+              src="assets/sawi-preview.svg"
+              alt="Abstract preview of SAWI interface showing research notes, prototype panels, and testing results."
+            />
+            <div class="case-stage-overlay"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Nav -->
+      <div class="container">
+        <nav class="case-nav reveal" aria-label="Case study sections">
+          <a href="#problem" class="active">Problem</a>
+          <a href="#compare">Before / After</a>
+          <a href="#process">Process</a>
+          <a href="#artifacts">Artifacts</a>
+          <a href="#a11y">Accessibility</a>
+          <a href="#impact">Impact</a>
+        </nav>
+      </div>
+
+      <!-- Problem -->
+      <section class="section" id="problem" data-case-section aria-labelledby="problem-heading">
+        <div class="container">
+          <div class="problem-grid">
+            <div class="reveal">
+              <p class="eyebrow">The Challenge</p>
+              <h2 class="section-title" id="problem-heading">Too much<br />friction.</h2>
+            </div>
+            <div class="reveal reveal-delay-1">
+              <p class="section-desc" style="max-width: none">
+                Users needed clearer paths through dense auction information, legacy content, and detailed
+                public-sector requirements. The challenge wasn't making pages prettier — it was making complex
+                information easier to trust, scan, and act on.
+              </p>
+              <ul class="problem-list">
+                <li>Reviewed 30+ legacy documents for duplicated, buried, or unclear information.</li>
+                <li>Interviewed stakeholders to understand constraints, priorities, and compliance needs.</li>
+                <li>Mapped pain points by task type and likely user confusion patterns.</li>
+                <li>Converted findings into navigation, content hierarchy, and prototype decisions.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Before / After Comparison -->
+      <section class="compare-section" id="compare" data-case-section aria-labelledby="compare-heading">
+        <div class="container">
+          <header class="section-header center reveal">
+            <p class="eyebrow">Transformation</p>
+            <h2 class="section-title" id="compare-heading">Drag to compare.</h2>
+            <p class="section-desc">A conceptual before/after showing the shift from dense legacy patterns to clearer task flows.</p>
+          </header>
+
+          <div class="compare-wrapper reveal" role="img" aria-label="Before and after comparison of SAWI interface approach">
+            <div class="compare-before">
+              <p class="compare-label">Before</p>
+              <div class="compare-content">
+                <h3>Legacy friction</h3>
+                <p>Dense pages, buried information, inconsistent navigation.</p>
+                <ul>
+                  <li>30+ documents with duplicated content</li>
+                  <li>Unclear task entry points</li>
+                  <li>Low scanability for auction details</li>
+                  <li>Inconsistent component patterns</li>
+                </ul>
+              </div>
+            </div>
+            <div class="compare-after">
+              <p class="compare-label">After</p>
+              <div class="compare-content">
+                <h3>Clearer paths</h3>
+                <p>Structured hierarchy, reusable components, validated flows.</p>
+                <ul>
+                  <li>Task-oriented navigation</li>
+                  <li>Stronger visual hierarchy</li>
+                  <li>Simplified entry points</li>
+                  <li>WCAG 2.2 AA alignment</li>
+                </ul>
+              </div>
+            </div>
+            <div class="compare-handle" aria-hidden="true"></div>
+          </div>
+          <p class="compare-hint reveal">← Drag the handle or click anywhere to compare →</p>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section class="section" id="process" data-case-section aria-labelledby="process-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow">Design Process</p>
+            <h2 class="section-title" id="process-heading">Find. Shape. Test.</h2>
+            <p class="section-desc">
+              Four phases that moved the design from evidence to interface decisions. Click each step to explore.
+            </p>
+          </header>
+
+          <div class="process-timeline">
+            <article class="process-step reveal" data-process-step>
+              <button class="process-step-btn" type="button" aria-expanded="false">
+                <span class="process-step-num">01</span>
+                <strong>Find the friction</strong>
+                <span class="process-step-icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-step-body">
+                <div class="process-step-content">
+                  <p>
+                    I used stakeholder interviews and document review to identify where users would likely lose
+                    confidence, miss critical details, or need extra support navigating auction information.
+                  </p>
+                  <ul>
+                    <li>Conducted stakeholder interviews across teams and user groups</li>
+                    <li>Audited 30+ legacy documents for content duplication and gaps</li>
+                    <li>Created pain-point maps organized by task type and confusion likelihood</li>
+                    <li>Prioritized findings by user impact and implementation feasibility</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="process-step reveal reveal-delay-1" data-process-step>
+              <button class="process-step-btn" type="button" aria-expanded="false">
+                <span class="process-step-num">02</span>
+                <strong>Shape the system</strong>
+                <span class="process-step-icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-step-body">
+                <div class="process-step-content">
+                  <p>
+                    Findings became design priorities: clearer hierarchy, stronger scanning patterns, simpler
+                    entry points, and reusable components for consistency across the site.
+                  </p>
+                  <ul>
+                    <li>Defined information architecture and navigation structure</li>
+                    <li>Established component library patterns in Figma</li>
+                    <li>Created content hierarchy guidelines for dense public-sector material</li>
+                    <li>Aligned design priorities with stakeholder constraints</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="process-step reveal reveal-delay-2" data-process-step>
+              <button class="process-step-btn" type="button" aria-expanded="false">
+                <span class="process-step-num">03</span>
+                <strong>Make it testable</strong>
+                <span class="process-step-icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-step-body">
+                <div class="process-step-content">
+                  <p>
+                    I created 50+ Figma mockups and four HTML prototypes so the team could evaluate interaction
+                    behavior — not only static screens.
+                  </p>
+                  <ul>
+                    <li>Explored multiple visual directions for hierarchy and forms</li>
+                    <li>Built 4 interactive HTML prototypes for real behavior testing</li>
+                    <li>Tested responsiveness, interaction states, and edge cases</li>
+                    <li>Validated accessibility patterns before usability sessions</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="process-step reveal reveal-delay-3" data-process-step>
+              <button class="process-step-btn" type="button" aria-expanded="false">
+                <span class="process-step-num">04</span>
+                <strong>Validate the path</strong>
+                <span class="process-step-icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-step-body">
+                <div class="process-step-content">
+                  <p>
+                    I co-led usability testing with 20 participants and used the results to refine language,
+                    layout, navigation, and accessibility details.
+                  </p>
+                  <ul>
+                    <li>Designed and facilitated usability sessions with 20 participants</li>
+                    <li>Synthesized feedback into actionable design recommendations</li>
+                    <li>Iterated on language, layout, and navigation based on test results</li>
+                    <li>Aligned final designs with WCAG 2.2 AA accessibility standards</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Artifacts -->
+      <section class="section" id="artifacts" data-case-section aria-labelledby="artifacts-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow">Deliverables</p>
+            <h2 class="section-title" id="artifacts-heading">Proof of thought.</h2>
+            <p class="section-desc">Artifacts that bridged research findings to shippable interface decisions.</p>
+          </header>
+
+          <div class="artifact-grid">
+            <article class="artifact-card reveal">
+              <div class="artifact-icon" aria-hidden="true">📋</div>
+              <h3>Audit Map</h3>
+              <p>
+                Legacy content grouped by pain point, task type, and likely user confusion — the foundation for
+                every design decision that followed.
+              </p>
+            </article>
+            <article class="artifact-card reveal reveal-delay-1">
+              <div class="artifact-icon" aria-hidden="true">🎨</div>
+              <h3>Figma Range</h3>
+              <p>
+                50+ screens exploring multiple visual directions for hierarchy, components, forms, and task
+                entry points across the auction workflow.
+              </p>
+            </article>
+            <article class="artifact-card reveal reveal-delay-2">
+              <div class="artifact-icon" aria-hidden="true">💻</div>
+              <h3>HTML Prototypes</h3>
+              <p>
+                Four working prototypes testing responsiveness, interaction states, keyboard navigation, and
+                accessibility before formal usability sessions.
+              </p>
+            </article>
+            <article class="artifact-card reveal reveal-delay-3">
+              <div class="artifact-icon" aria-hidden="true">📊</div>
+              <h3>Test Synthesis</h3>
+              <p>
+                Participant feedback from 20 users turned into prioritized design recommendations, iteration
+                notes, and accessibility refinements.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accessibility -->
+      <section class="section" id="a11y" data-case-section aria-labelledby="a11y-heading">
+        <div class="container">
+          <header class="section-header center reveal">
+            <p class="eyebrow">Accessibility</p>
+            <h2 class="section-title" id="a11y-heading">Built for everyone.</h2>
+            <p class="section-desc">
+              Accessibility wasn't an afterthought — it shaped hierarchy, contrast, focus states, and content
+              structure from the first audit.
+            </p>
+          </header>
+
+          <div class="a11y-grid">
+            <article class="a11y-card reveal">
+              <h3>♿ WCAG 2.2 AA</h3>
+              <p>
+                Color contrast, focus indicators, semantic structure, and form labels aligned with WCAG 2.2 AA
+                throughout the design system.
+              </p>
+            </article>
+            <article class="a11y-card reveal reveal-delay-1">
+              <h3>🔊 Screen Reader</h3>
+              <p>
+                Informed by NVDA testing experience from QA work on broadcast certificate forms — ensuring
+                content reads logically and actions are discoverable.
+              </p>
+            </article>
+            <article class="a11y-card reveal reveal-delay-2">
+              <h3>⌨️ Keyboard First</h3>
+              <p>
+                HTML prototypes validated tab order, focus management, and keyboard-operable interactions before
+                they reached usability testing.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Impact -->
+      <section class="section" id="impact" data-case-section aria-labelledby="impact-heading">
+        <div class="container">
+          <header class="section-header center reveal">
+            <p class="eyebrow">Impact</p>
+            <h2 class="section-title" id="impact-heading">Numbers that matter.</h2>
+          </header>
+
+          <div class="impact-grid reveal">
+            <div class="impact-stat">
+              <strong data-count="50" data-suffix="+">0</strong>
+              <span>Mockups</span>
+            </div>
+            <div class="impact-stat">
+              <strong data-count="4">0</strong>
+              <span>HTML Prototypes</span>
+            </div>
+            <div class="impact-stat">
+              <strong data-count="20">0</strong>
+              <span>Participants</span>
+            </div>
+            <div class="impact-stat">
+              <strong data-count="30" data-suffix="+">0</strong>
+              <span>Docs Reviewed</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact CTA -->
+      <section class="section contact-section" id="contact" aria-labelledby="case-contact-heading">
+        <div class="container">
+          <div class="contact-card reveal">
+            <p class="eyebrow">What's Next</p>
+            <h2 class="section-title" id="case-contact-heading">Want to see more?</h2>
+            <p class="section-desc">
+              This case study is structured for deeper artifacts — Figma links, research snippets, heuristic
+              notes, and before/after screenshots. Reach out to discuss the full project scope.
+            </p>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="mailto:Rs.Rishi.Singla@gmail.com">Get in touch</a>
+              <a class="btn btn-ghost" href="index.html#work">More projects</a>
+              <a class="btn btn-ghost" href="../assets/Rishi-Singla-Resume.pdf">Download resume</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Rishi Singla · SAWI Case Study</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Portfolio</a>
+        <a href="mailto:Rs.Rishi.Singla@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/rs-rishi-singla/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.figma.com/@RishiSingla" target="_blank" rel="noopener">Figma</a>
+      </nav>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
