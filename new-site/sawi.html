@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAWI Case Study — Rishi Singla</title>
+  <meta name="description" content="UX/UI case study: Spectrum Auctions Website Improvement (SAWI) — research, accessibility, prototyping, and usability validation for the Government of Canada.">
+  <meta name="author" content="Rishi Singla">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../Images/Memoji.png">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Font Awesome -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+</head>
+
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader-content">
+      <div class="loader-logo">SAWI</div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+      <div class="loader-text">Loading case study</div>
+    </div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">RS.</a>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="#overview" class="nav__link" data-section="overview">Overview</a>
+        <a href="#process" class="nav__link" data-section="process">Process</a>
+        <a href="#discovery" class="nav__link" data-section="discovery">Discovery</a>
+        <a href="#tools" class="nav__link" data-section="tools">Tools</a>
+        <a href="#reflection" class="nav__link" data-section="reflection">Reflection</a>
+        <a href="#contact" class="nav__cta">Let's Talk</a>
+      </div>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== CASE STUDY HERO ===== -->
+  <section class="case-hero" id="case-hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__orbs">
+      <div class="hero__orb hero__orb--violet"></div>
+      <div class="hero__orb hero__orb--cyan"></div>
+    </div>
+
+    <div class="case-hero__content">
+      <a href="index.html" class="case-hero__back">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Back to Portfolio
+      </a>
+
+      <div class="case-hero__badge">
+        <i class="fas fa-flask" style="font-size:0.7rem"></i>
+        UX/UI Case Study
+      </div>
+
+      <h1 class="case-hero__title">
+        Spectrum Auctions Website <span class="gradient-text">Improvement</span>
+      </h1>
+
+      <p class="case-hero__subtitle">
+        End-to-end UX/UI case study focused on research, accessibility, prototyping, and usability validation for the Government of Canada.
+      </p>
+
+      <div class="case-hero__meta">
+        <div class="case-hero__meta-item">
+          <div class="case-hero__meta-label">Role</div>
+          <div class="case-hero__meta-value">Student Designer</div>
+        </div>
+        <div class="case-hero__meta-item">
+          <div class="case-hero__meta-label">Timeline</div>
+          <div class="case-hero__meta-value">Jan – Sept 2025</div>
+        </div>
+        <div class="case-hero__meta-item">
+          <div class="case-hero__meta-label">Team</div>
+          <div class="case-hero__meta-value">6 People</div>
+        </div>
+        <div class="case-hero__meta-item">
+          <div class="case-hero__meta-label">Outputs</div>
+          <div class="case-hero__meta-value">50+ Screens</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OVERVIEW ===== -->
+  <section class="section" id="overview">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <span class="section__label">Project Context</span>
+        <h2 class="section__title">Project <span class="gradient-text">Overview</span></h2>
+      </div>
+
+      <div class="case-overview__grid">
+        <div class="case-overview__left reveal">
+          <h3>The Challenge</h3>
+          <p class="case-overview__text">
+            The Spectrum and Telecommunications Sector of the Government of Canada needed a redesigned auction experience. The existing spectrum auction journey was difficult to navigate for public applicants and internal teams, with dense information and inconsistent task flow.
+          </p>
+          <p class="case-overview__text">
+            The goal was to redesign the experience to improve clarity, reduce user friction, and meet WCAG 2.2 AA accessibility requirements.
+          </p>
+          <p class="case-overview__text">
+            The project was delivered through a structured UX process that combined stakeholder collaboration, evidence-based design decisions, and iterative testing. The final direction improved wayfinding, content comprehension, and task completion confidence across the auction workflow.
+          </p>
+
+          <div class="case-hmw" style="margin-top: var(--space-2xl)">
+            <strong style="color: var(--violet-400);">HMW:</strong> How might we design a spectrum auction experience that helps users find critical information faster, complete tasks with fewer errors, and feel confident at every step of the process?
+          </div>
+        </div>
+
+        <div class="case-snapshot reveal">
+          <h4>Case Study Snapshot</h4>
+          <div class="case-snapshot__list">
+            <div class="case-snapshot__item">
+              <span class="case-snapshot__label">Client</span>
+              <span class="case-snapshot__value">Spectrum & Telecom Sector (Gov. of Canada)</span>
+            </div>
+            <div class="case-snapshot__item">
+              <span class="case-snapshot__label">Role</span>
+              <span class="case-snapshot__value">Student Designer</span>
+            </div>
+            <div class="case-snapshot__item">
+              <span class="case-snapshot__label">Timeline</span>
+              <span class="case-snapshot__value">January – September 2025</span>
+            </div>
+            <div class="case-snapshot__item">
+              <span class="case-snapshot__label">Team Size</span>
+              <span class="case-snapshot__value">6 people</span>
+            </div>
+            <div class="case-snapshot__item">
+              <span class="case-snapshot__label">Outputs</span>
+              <span class="case-snapshot__value">50+ Figma screens, 4 HTML prototypes</span>
+            </div>
+            <div class="case-snapshot__item">
+              <span class="case-snapshot__label">Deliverable</span>
+              <span class="case-snapshot__value">Usability findings report</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== UX PROCESS ===== -->
+  <section class="section case-process" id="process">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <span class="section__label">How I Did It</span>
+        <h2 class="section__title">UX/UI <span class="gradient-text">Process</span></h2>
+        <p class="section__subtitle">A structured, five-phase approach from discovery to delivery.</p>
+      </div>
+
+      <!-- Step 1 -->
+      <div class="case-step reveal">
+        <div class="case-step__number">1</div>
+        <div class="case-step__content">
+          <span class="case-step__date">January 2025</span>
+          <h4 class="case-step__title">Discovery & Research</h4>
+          <span class="case-step__subtitle">Problem Framing</span>
+          <p class="case-step__desc">
+            We started by interviewing internal stakeholders and reviewing 30+ legacy documents to map current user journeys and identify friction points in the spectrum auction experience. This phase clarified key pain points for both public users and internal teams, and defined the project goals, constraints, and success metrics.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="case-step reveal">
+        <div class="case-step__number">2</div>
+        <div class="case-step__content">
+          <span class="case-step__date">February – March 2025</span>
+          <h4 class="case-step__title">Information Architecture & Content Design</h4>
+          <span class="case-step__subtitle">Structure & Clarity</span>
+          <p class="case-step__desc">
+            Based on research insights, I reorganized navigation and page flow to make high-priority tasks easier to find and complete. I simplified labels, reduced content density, and introduced a clearer step-by-step structure so users could understand eligibility, timelines, and submission requirements with less effort.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="case-step reveal">
+        <div class="case-step__number">3</div>
+        <div class="case-step__content">
+          <span class="case-step__date">April – July 2025</span>
+          <h4 class="case-step__title">Prototyping & Iteration</h4>
+          <span class="case-step__subtitle">Design Validation</span>
+          <p class="case-step__desc">
+            I designed 50+ Figma screens and built 4 HTML prototype versions to test layout, interaction patterns, and content hierarchy. Each iteration was refined using stakeholder feedback and observed user behavior, allowing the team to quickly validate decisions before implementation.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="case-step reveal">
+        <div class="case-step__number">4</div>
+        <div class="case-step__content">
+          <span class="case-step__date">August – September 2025</span>
+          <h4 class="case-step__title">Usability Testing & Accessibility</h4>
+          <span class="case-step__subtitle">Inclusive Experience</span>
+          <p class="case-step__desc">
+            I co-led usability testing with 20 participants and translated findings into targeted improvements for navigation, readability, and task completion. Accessibility checks were built into every round, including keyboard flow, screen reader behavior, and contrast verification, to ensure final outputs aligned with WCAG 2.2 AA standards.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 5 -->
+      <div class="case-step reveal">
+        <div class="case-step__number">5</div>
+        <div class="case-step__content">
+          <span class="case-step__date">Pilot Validation Phase</span>
+          <h4 class="case-step__title">Outcomes & Impact</h4>
+          <span class="case-step__subtitle">Business & User Value</span>
+          <p class="case-step__desc">
+            Proposed direction from testing showed promising early indicators: users completed primary navigation tasks faster, reported lower confusion around eligibility steps, and gave stronger confidence ratings for understanding next actions. Internal stakeholders also reported that the revised structure better supported policy communication and reduced repetitive clarification requests.
+          </p>
+        </div>
+      </div>
+
+      <!-- Prototype CTA -->
+      <div class="case-cta-band reveal">
+        <h4>🔗 Interactive Prototype</h4>
+        <p>Explore the HTML prototype used for usability testing and stakeholder reviews.</p>
+        <a href="../SAWI/auction-landing-page.html" class="btn btn--primary">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          View Interactive Prototype
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PAIN POINTS ===== -->
+  <section class="section" id="discovery">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <span class="section__label">Problem Discovery</span>
+        <h2 class="section__title">Key <span class="gradient-text">Pain Points</span></h2>
+        <p class="section__subtitle">Synthesized from stakeholder interviews and user journey mapping.</p>
+      </div>
+
+      <div class="case-painpoints__list stagger-children">
+        <div class="case-painpoint reveal">
+          <div class="case-painpoint__icon">
+            <i class="fas fa-eye-slash"></i>
+          </div>
+          <p class="case-painpoint__text">
+            Important information was buried in long content blocks and hard to scan quickly.
+          </p>
+        </div>
+
+        <div class="case-painpoint reveal">
+          <div class="case-painpoint__icon">
+            <i class="fas fa-route"></i>
+          </div>
+          <p class="case-painpoint__text">
+            Users needed too many steps to move between auction stages and supporting documents.
+          </p>
+        </div>
+
+        <div class="case-painpoint reveal">
+          <div class="case-painpoint__icon">
+            <i class="fas fa-exchange-alt"></i>
+          </div>
+          <p class="case-painpoint__text">
+            Terminology was inconsistent across pages, creating uncertainty and avoidable mistakes.
+          </p>
+        </div>
+
+        <div class="case-painpoint reveal">
+          <div class="case-painpoint__icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <p class="case-painpoint__text">
+            Internal teams spent significant time answering recurring process questions.
+          </p>
+        </div>
+
+        <div class="case-painpoint reveal">
+          <div class="case-painpoint__icon">
+            <i class="fas fa-universal-access"></i>
+          </div>
+          <p class="case-painpoint__text">
+            Accessibility gaps made navigation harder for keyboard and screen-reader users.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== METHODS & TOOLS ===== -->
+  <section class="section case-process" id="tools">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <span class="section__label">How I Worked</span>
+        <h2 class="section__title">Methods & <span class="gradient-text">Tools</span></h2>
+      </div>
+
+      <div class="case-tools__grid">
+        <div class="case-tools__category reveal">
+          <h4 class="case-tools__category-title">🔬 Research & Synthesis</h4>
+          <p class="case-tools__category-desc">
+            Understanding user and business needs through interviews, document review, and journey mapping to identify friction points and define measurable UX goals.
+          </p>
+          <div class="case-tools__chips">
+            <span class="case-tool-chip">Stakeholder Interviews</span>
+            <span class="case-tool-chip">Journey Mapping</span>
+            <span class="case-tool-chip">Miro Workshops</span>
+            <span class="case-tool-chip">Legacy Document Review</span>
+          </div>
+        </div>
+
+        <div class="case-tools__category reveal">
+          <h4 class="case-tools__category-title">🎨 Design & Validation</h4>
+          <p class="case-tools__category-desc">
+            Testing ideas before handoff using Figma wireframes, HTML/CSS prototypes, and usability/accessibility validation sessions.
+          </p>
+          <div class="case-tools__chips">
+            <span class="case-tool-chip">Figma Prototyping</span>
+            <span class="case-tool-chip">HTML/CSS Test Builds</span>
+            <span class="case-tool-chip">Userlytics Sessions</span>
+            <span class="case-tool-chip">NVDA Accessibility Checks</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core toolkit callout -->
+      <div class="case-cta-band reveal" style="margin-top: var(--space-2xl); text-align: left;">
+        <h4>🧰 Core Toolkit</h4>
+        <p style="max-width:100%">
+          Figma, GitHub, Userlytics, Miro, HTML/CSS prototypes, NVDA, WCAG 2.2 AA checklists, and collaborative feedback sessions with stakeholders.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REFLECTION ===== -->
+  <section class="section" id="reflection">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <span class="section__label">Looking Back</span>
+        <h2 class="section__title"><span class="gradient-text">Reflection</span></h2>
+      </div>
+
+      <div class="case-reflection__card reveal">
+        <h4>What I Learned & What I Would Improve</h4>
+        <p class="case-reflection__text">
+          This project strengthened my ability to design in policy-heavy environments where clarity and trust are as important as visual design quality. Working within government constraints taught me how to balance stakeholder needs with user-centered thinking, and how to advocate for design decisions with evidence.
+          <br><br>
+          If I were continuing this work, I would expand mobile-first testing earlier, run another accessibility audit with assistive technology users, and add a metrics dashboard to monitor task completion and drop-off trends after launch.
+        </p>
+      </div>
+
+      <!-- Back to portfolio CTA -->
+      <div style="text-align: center; margin-top: var(--space-3xl);" class="reveal">
+        <a href="index.html" class="btn btn--primary">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Back to Portfolio
+        </a>
+        <a href="mailto:Rs.Rishi.Singla@gmail.com" class="btn btn--secondary" style="margin-left: var(--space-md);">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT (same as main page) ===== -->
+  <section class="section contact" id="contact">
+    <div class="contact__bg"></div>
+    <div class="hero__orbs">
+      <div class="hero__orb hero__orb--violet" style="width:300px;height:300px;top:20%;left:10%"></div>
+      <div class="hero__orb hero__orb--cyan" style="width:250px;height:250px;bottom:20%;right:15%"></div>
+    </div>
+    <div class="section__inner contact__inner">
+      <div class="section__header reveal">
+        <span class="section__label">Let's Connect</span>
+        <h2 class="contact__title">Interested in <span class="gradient-text">Working Together</span>?</h2>
+      </div>
+
+      <div class="contact__grid stagger-children">
+        <div class="contact__card reveal">
+          <div class="contact__card-icon">✉️</div>
+          <div class="contact__card-label">Email</div>
+          <div class="contact__card-value">
+            <a href="mailto:Rs.Rishi.Singla@gmail.com">Rs.Rishi.Singla@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact__card reveal">
+          <div class="contact__card-icon">📱</div>
+          <div class="contact__card-label">Phone</div>
+          <div class="contact__card-value">
+            <a href="tel:+16476250531">+1 (647) 625-0531</a>
+          </div>
+        </div>
+        <div class="contact__card reveal">
+          <div class="contact__card-icon">📍</div>
+          <div class="contact__card-label">Location</div>
+          <div class="contact__card-value">Ottawa / Toronto, Canada</div>
+        </div>
+      </div>
+
+      <div style="text-align:center;" class="reveal">
+        <a href="mailto:Rs.Rishi.Singla@gmail.com" class="btn btn--primary" style="font-size:1.1rem;padding:18px 40px;">
+          Let's Talk
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <a href="#case-hero" class="footer__back-top" aria-label="Back to top">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </a>
+    <p class="footer__text">
+      © 2025 Rishi Singla · Built with ☕ and curiosity
+    </p>
+  </footer>
+
+  <!-- Scripts (no game on case study page) -->
+  <script src="main.js"></script>
+</body>
+</html>

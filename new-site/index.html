@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rishi Singla — UX/UI Designer & Developer</title>
+  <meta name="description" content="Rishi Singla is an aspiring software engineer and UX/UI designer specializing in accessible, user-focused technology. View projects, case studies, and more.">
+  <meta name="author" content="Rishi Singla">
+  <meta name="keywords" content="Rishi Singla, UX Designer, UI Designer, Software Developer, Portfolio, University of Ottawa, Computer Science">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Rishi Singla — UX/UI Designer & Developer">
+  <meta property="og:description" content="Portfolio showcasing UX/UI design and full-stack development work.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../Images/Memoji.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../Images/Memoji.png">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Font Awesome -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+</head>
+
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader-content">
+      <div class="loader-logo">RS</div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+      <div class="loader-text">Loading experience</div>
+    </div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">RS.</a>
+      <div class="nav__links" id="nav-links">
+        <a href="#about" class="nav__link" data-section="about">About</a>
+        <a href="#skills" class="nav__link" data-section="skills">Skills</a>
+        <a href="#experience" class="nav__link" data-section="experience">Experience</a>
+        <a href="#projects" class="nav__link" data-section="projects">Projects</a>
+        <a href="sawi.html" class="nav__link">SAWI</a>
+        <a href="#contact" class="nav__cta">Let's Talk</a>
+      </div>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__orbs">
+      <div class="hero__orb hero__orb--violet"></div>
+      <div class="hero__orb hero__orb--cyan"></div>
+      <div class="hero__orb hero__orb--coral"></div>
+    </div>
+
+    <div class="hero__content">
+      <!-- Left: Text -->
+      <div class="hero__text">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Open to Opportunities
+        </div>
+        <p class="hero__greeting">Hey there, I'm</p>
+        <h1 class="hero__name">
+          <span class="gradient-text">Rishi Singla</span>
+        </h1>
+        <p class="hero__roles">
+          <span id="typed-text"></span><span class="hero__type-cursor"></span>
+        </p>
+        <div class="hero__ctas">
+          <a href="#projects" class="btn btn--primary">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            View My Work
+          </a>
+          <a href="sawi.html" class="btn btn--secondary">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4"/><path d="M12 16V8"/></svg>
+            SAWI Case Study
+          </a>
+        </div>
+        <div class="hero__social">
+          <a href="https://github.com/RishiSingla04" class="hero__social-link" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="http://www.linkedin.com/in/rs-rishi-singla" class="hero__social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.figma.com/@RishiSingla" class="hero__social-link" target="_blank" rel="noopener" aria-label="Figma">
+            <i class="fab fa-figma"></i>
+          </a>
+          <a href="mailto:Rs.Rishi.Singla@gmail.com" class="hero__social-link" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Game -->
+      <div class="hero__game-panel">
+        <div class="game-container" id="game-wrapper">
+          <div class="game-container__header">
+            <div class="game-container__title">
+              <span class="game-container__title-dot"></span>
+              rishi_quest.exe
+            </div>
+            <div class="game-container__controls">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <canvas id="game-canvas" width="520" height="360"></canvas>
+          <div class="game-container__footer">
+            <span class="game-container__hint" id="game-hint">Arrow keys / WASD to move</span>
+            <button class="game-container__skip" id="game-skip">Skip →</button>
+          </div>
+          <!-- Notification popup over game -->
+          <div class="game-notification" id="game-notification">
+            <div class="game-notification__title" id="game-notif-title"></div>
+            <div class="game-notification__text" id="game-notif-text"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <span class="section__label">Get to Know Me</span>
+        <h2 class="section__title">About <span class="gradient-text">Me</span></h2>
+        <p class="section__subtitle">Bridging the gap between design thinking and engineering precision.</p>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__photo-wrapper reveal">
+          <div class="about__photo-frame">
+            <img src="../Images/Rishi.jpg" alt="Photo of Rishi Singla" loading="lazy">
+          </div>
+          <div class="about__photo-decor"></div>
+        </div>
+
+        <div class="about__info reveal">
+          <h3>UX/UI Designer & Developer</h3>
+          <p class="about__bio">
+            I'm an aspiring software engineer with hands-on experience in full-stack development, Android applications, and UX design. Skilled in both agile team settings and independent, research-driven design projects. Proficient in Java, Python, SQL, and HTML/CSS, with a strong passion for building accessible, user-focused technology solutions.
+            <br><br>
+            Currently working as a Junior Analyst with Innovation, Science and Economic Development Canada where I conduct user experience research and design analysis through heuristic analysis. I specialize in creating inclusive digital experiences that meet WCAG 2.2 AA standards.
+          </p>
+
+          <div class="about__stats stagger-children">
+            <div class="about__stat">
+              <div class="about__stat-number" data-count="50">0</div>
+              <div class="about__stat-label">Figma Screens</div>
+            </div>
+            <div class="about__stat">
+              <div class="about__stat-number" data-count="20">0</div>
+              <div class="about__stat-label">Usability Tests</div>
+            </div>
+            <div class="about__stat">
+              <div class="about__stat-number" data-count="4">0</div>
+              <div class="about__stat-label">HTML Prototypes</div>
+            </div>
+          </div>
+
+          <div class="about__ctas">
+            <a href="../Rishi's Resume.pdf" class="btn btn--primary" download>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn--secondary">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section skills" id="skills">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <span class="section__label">What I Work With</span>
+        <h2 class="section__title">Skills & <span class="gradient-text">Tools</span></h2>
+        <p class="section__subtitle">A versatile toolkit spanning design, development, and quality assurance.</p>
+      </div>
+
+      <div class="skills__grid stagger-children">
+        <!-- Development -->
+        <div class="skills__category reveal">
+          <div class="skills__category-icon">💻</div>
+          <h4 class="skills__category-title">Development</h4>
+          <div class="skills__list">
+            <span class="skills__tag">Java</span>
+            <span class="skills__tag">Python</span>
+            <span class="skills__tag">HTML/CSS</span>
+            <span class="skills__tag">JavaScript</span>
+            <span class="skills__tag">C++</span>
+            <span class="skills__tag">SQL</span>
+            <span class="skills__tag">Android</span>
+            <span class="skills__tag">Git/GitHub</span>
+          </div>
+        </div>
+
+        <!-- Design -->
+        <div class="skills__category reveal">
+          <div class="skills__category-icon">🎨</div>
+          <h4 class="skills__category-title">Design & Prototyping</h4>
+          <div class="skills__list">
+            <span class="skills__tag">Figma</span>
+            <span class="skills__tag">Wireframing</span>
+            <span class="skills__tag">Prototyping</span>
+            <span class="skills__tag">Tinkercad</span>
+            <span class="skills__tag">3D Modeling</span>
+            <span class="skills__tag">Design Systems</span>
+          </div>
+        </div>
+
+        <!-- UX Research -->
+        <div class="skills__category reveal">
+          <div class="skills__category-icon">🔬</div>
+          <h4 class="skills__category-title">UX Research</h4>
+          <div class="skills__list">
+            <span class="skills__tag">User Interviews</span>
+            <span class="skills__tag">Usability Testing</span>
+            <span class="skills__tag">Heuristic Analysis</span>
+            <span class="skills__tag">Journey Mapping</span>
+            <span class="skills__tag">A/B Testing</span>
+            <span class="skills__tag">Miro</span>
+          </div>
+        </div>
+
+        <!-- Accessibility -->
+        <div class="skills__category reveal">
+          <div class="skills__category-icon">♿</div>
+          <h4 class="skills__category-title">Quality & Accessibility</h4>
+          <div class="skills__list">
+            <span class="skills__tag">WCAG 2.2 AA</span>
+            <span class="skills__tag">NVDA</span>
+            <span class="skills__tag">Screen Reader Testing</span>
+            <span class="skills__tag">QA/QC Testing</span>
+            <span class="skills__tag">Userlytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section" id="experience">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <span class="section__label">Where I've Worked</span>
+        <h2 class="section__title">Experience & <span class="gradient-text">Education</span></h2>
+      </div>
+
+      <div class="timeline">
+        <!-- ISED UX/UI -->
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__date">Jan 2025 – Sept 2025 · Jan 2026 – Present</span>
+            <h4 class="timeline__title">UX/UI Researcher & Designer</h4>
+            <span class="timeline__company">ISED, Government of Canada</span>
+            <p class="timeline__desc">
+              Conducted <strong>user experience research</strong> through <strong>stakeholder interviews</strong> and review of 30+ legacy documents to identify pain points. <strong>Designed</strong> 50+ Figma prototypes and developed 4 HTML versions to test <strong>accessibility and usability improvements.</strong> Co-led <strong>planning and execution of usability testing</strong> sessions with 20 participants. Ensured all design outputs aligned with <strong>WCAG 2.2 AA standards</strong>.
+            </p>
+            <div class="timeline__tags">
+              <span class="timeline__tag">Figma</span>
+              <span class="timeline__tag">UX Research</span>
+              <span class="timeline__tag">WCAG</span>
+              <span class="timeline__tag">HTML/CSS</span>
+              <span class="timeline__tag">Usability</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ISED QA/QC -->
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__date">Sept 2025 – Dec 2025</span>
+            <h4 class="timeline__title">QA/QC Analyst</h4>
+            <span class="timeline__company">ISED, Government of Canada</span>
+            <p class="timeline__desc">
+              <strong>Developed and executed</strong> test cases for the <strong>broadcast certificate renewal form</strong>, ensuring accurate functionality, usability, and compliance. Co-led the <strong>end-to-end</strong> testing process. Performed accessibility testing using <strong>NVDA</strong> to ensure compliance with <strong>WCAG 2.2 AA</strong> standards.
+            </p>
+            <div class="timeline__tags">
+              <span class="timeline__tag">QA Testing</span>
+              <span class="timeline__tag">NVDA</span>
+              <span class="timeline__tag">WCAG</span>
+              <span class="timeline__tag">Accessibility</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEM Director -->
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__date">May 2023 – Jan 2024</span>
+            <h4 class="timeline__title">STEM Director</h4>
+            <span class="timeline__company">City of Brampton</span>
+            <p class="timeline__desc">
+              <strong>Strategically planned, organized and executed</strong> engaging programs, improving participant retention by 15%. <strong>Led</strong> a team in developing and delivering STEM programs that engaged over 100 participants. <strong>Maintained</strong> compliance with safety protocols, achieving a 100% safety record.
+            </p>
+            <div class="timeline__tags">
+              <span class="timeline__tag">Leadership</span>
+              <span class="timeline__tag">Program Design</span>
+              <span class="timeline__tag">STEM Education</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Camp Leader -->
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__date">Jun 2022 – Aug 2022</span>
+            <h4 class="timeline__title">Camp Leader</h4>
+            <span class="timeline__company">City of Brampton</span>
+            <p class="timeline__desc">
+              Managed large camps while maintaining complete vigilance. Completed administrative duties promptly and made daily in-person follow-ups with parents/guardians. Enforced Corporate Policies, Confidentiality Guidelines, and Health and Safety Standards.
+            </p>
+            <div class="timeline__tags">
+              <span class="timeline__tag">Team Management</span>
+              <span class="timeline__tag">Communication</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="section__header reveal" style="margin-top: var(--space-5xl)">
+        <span class="section__label">Education</span>
+      </div>
+
+      <div class="education__card reveal">
+        <div class="education__icon">🎓</div>
+        <div class="education__info">
+          <h4>University of Ottawa</h4>
+          <div class="education__degree">Honours B.Sc. — Major in Computer Science</div>
+          <div class="education__date">Expected: April 2026</div>
+          <p class="education__desc">
+            Enrolled in Computer Science, Computer Engineering, Software Engineering and Entrepreneurial courses. Attained a 4.0 GPA in Introduction to Computing, Software Engineering and Programming Paradigms.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects" id="projects">
+    <div class="section__inner">
+      <div class="section__header reveal">
+        <span class="section__label">Featured Work</span>
+        <h2 class="section__title">My <span class="gradient-text">Projects</span></h2>
+        <p class="section__subtitle">A selection of work spanning UX design, development, and 3D modeling.</p>
+      </div>
+
+      <div class="projects__grid stagger-children">
+        <!-- SAWI -->
+        <div class="project-card reveal">
+          <div class="project-card__image">
+            <img src="../Images/SAWI.png" alt="SAWI — Spectrum Auctions Website Improvement" loading="lazy">
+            <div class="project-card__overlay"></div>
+            <span class="project-card__featured">★ Featured</span>
+          </div>
+          <div class="project-card__body">
+            <h4 class="project-card__title">SAWI — Spectrum Auctions</h4>
+            <p class="project-card__desc">
+              End-to-end UX/UI case study: research, accessibility, prototyping, and usability validation for the Government of Canada.
+            </p>
+            <div class="project-card__tech">
+              <span class="project-card__tech-tag">Figma</span>
+              <span class="project-card__tech-tag">HTML/CSS</span>
+              <span class="project-card__tech-tag">UX Research</span>
+              <span class="project-card__tech-tag">WCAG 2.2</span>
+            </div>
+            <div class="project-card__links">
+              <a href="sawi.html" class="project-card__link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View Case Study
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Figma Projects -->
+        <div class="project-card reveal">
+          <div class="project-card__image">
+            <img src="../Images/Figma-Projects.jpeg" alt="Figma Projects — Pathify and Cerberus AI" loading="lazy">
+            <div class="project-card__overlay"></div>
+          </div>
+          <div class="project-card__body">
+            <h4 class="project-card__title">Figma — App Designs</h4>
+            <p class="project-card__desc">
+              Pathify — an app guiding students from secondary school to university. Cerberus — AI software for a Mars rover. Designed prototypes and user flows.
+            </p>
+            <div class="project-card__tech">
+              <span class="project-card__tech-tag">Figma</span>
+              <span class="project-card__tech-tag">App Design</span>
+              <span class="project-card__tech-tag">Prototyping</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://www.figma.com/@RishiSingla" class="project-card__link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Figma Profile
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Java -->
+        <div class="project-card reveal">
+          <div class="project-card__image">
+            <img src="../Images/Java-Projects.jpeg" alt="Java Projects" loading="lazy">
+            <div class="project-card__overlay"></div>
+          </div>
+          <div class="project-card__body">
+            <h4 class="project-card__title">Java Projects</h4>
+            <p class="project-card__desc">
+              A collection of Java projects showcasing data structures, algorithms, and object-oriented programming fundamentals.
+            </p>
+            <div class="project-card__tech">
+              <span class="project-card__tech-tag">Java</span>
+              <span class="project-card__tech-tag">OOP</span>
+              <span class="project-card__tech-tag">Algorithms</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/stars/RishiSingla04/lists/java-projects" class="project-card__link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Python -->
+        <div class="project-card reveal">
+          <div class="project-card__image">
+            <img src="../Images/Python-Projects.jpeg" alt="Python Projects" loading="lazy">
+            <div class="project-card__overlay"></div>
+          </div>
+          <div class="project-card__body">
+            <h4 class="project-card__title">Python Projects</h4>
+            <p class="project-card__desc">
+              Python-based projects spanning automation, scripting, and algorithmic problem solving.
+            </p>
+            <div class="project-card__tech">
+              <span class="project-card__tech-tag">Python</span>
+              <span class="project-card__tech-tag">Scripting</span>
+              <span class="project-card__tech-tag">Automation</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/stars/RishiSingla04/lists/python-projects" class="project-card__link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- C++ -->
+        <div class="project-card reveal">
+          <div class="project-card__image">
+            <img src="../Images/C++-Projects.jpeg" alt="C++ Projects" loading="lazy">
+            <div class="project-card__overlay"></div>
+          </div>
+          <div class="project-card__body">
+            <h4 class="project-card__title">C++ Projects</h4>
+            <p class="project-card__desc">
+              Includes a two-way intersection with a railroad crossing simulator and other systems-level programming.
+            </p>
+            <div class="project-card__tech">
+              <span class="project-card__tech-tag">C++</span>
+              <span class="project-card__tech-tag">Systems</span>
+              <span class="project-card__tech-tag">Simulation</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://github.com/stars/RishiSingla04/lists/c-projects" class="project-card__link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Design -->
+        <div class="project-card reveal">
+          <div class="project-card__image">
+            <img src="../Images/3D-Design.jpeg" alt="Cerberus 3D Rover" loading="lazy">
+            <div class="project-card__overlay"></div>
+          </div>
+          <div class="project-card__body">
+            <h4 class="project-card__title">Cerberus — 3D Mars Rover</h4>
+            <p class="project-card__desc">
+              A companion rover designed for Mars. Created for the Wolfhacks Hackathon 2021, placing top 5 in the competition.
+            </p>
+            <div class="project-card__tech">
+              <span class="project-card__tech-tag">Tinkercad</span>
+              <span class="project-card__tech-tag">3D Modeling</span>
+              <span class="project-card__tech-tag">Hackathon</span>
+            </div>
+            <div class="project-card__links">
+              <a href="https://skfb.ly/oCS9o" class="project-card__link" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View 3D Model
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="contact__bg"></div>
+    <div class="hero__orbs">
+      <div class="hero__orb hero__orb--violet" style="width:300px;height:300px;top:20%;left:10%"></div>
+      <div class="hero__orb hero__orb--cyan" style="width:250px;height:250px;bottom:20%;right:15%"></div>
+    </div>
+    <div class="section__inner contact__inner">
+      <div class="section__header reveal">
+        <span class="section__label">Get in Touch</span>
+        <h2 class="contact__title">Let's Build Something <span class="gradient-text">Together</span></h2>
+        <p class="contact__subtitle">
+          Looking for an intern or collaborator? I'd love to connect and explore opportunities.
+        </p>
+      </div>
+
+      <div class="contact__grid stagger-children">
+        <div class="contact__card reveal">
+          <div class="contact__card-icon">✉️</div>
+          <div class="contact__card-label">Email</div>
+          <div class="contact__card-value">
+            <a href="mailto:Rs.Rishi.Singla@gmail.com">Rs.Rishi.Singla@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact__card reveal">
+          <div class="contact__card-icon">📱</div>
+          <div class="contact__card-label">Phone</div>
+          <div class="contact__card-value">
+            <a href="tel:+16476250531">+1 (647) 625-0531</a>
+          </div>
+        </div>
+        <div class="contact__card reveal">
+          <div class="contact__card-icon">📍</div>
+          <div class="contact__card-label">Location</div>
+          <div class="contact__card-value">Ottawa / Toronto, Canada</div>
+        </div>
+      </div>
+
+      <div class="contact__cta reveal" style="text-align:center;">
+        <a href="mailto:Rs.Rishi.Singla@gmail.com" class="btn btn--primary" style="font-size:1.1rem;padding:18px 40px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Let's Talk
+        </a>
+      </div>
+
+      <div class="contact__social reveal">
+        <a href="https://github.com/RishiSingla04" class="hero__social-link" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="http://www.linkedin.com/in/rs-rishi-singla" class="hero__social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.figma.com/@RishiSingla" class="hero__social-link" target="_blank" rel="noopener" aria-label="Figma">
+          <i class="fab fa-figma"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <a href="#hero" class="footer__back-top" aria-label="Back to top">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </a>
+    <p class="footer__text">
+      © 2025 Rishi Singla · Built with ☕ and curiosity
+    </p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="game.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
