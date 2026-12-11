@@ -1,714 +1,179 @@
 <!doctype html>
-<html class="no-js" lang="en">
-  <head>
-    <!--- basic page needs
-    ================================================== -->
-    <meta charset="utf-8" />
-    <title>Rishi Singla — UX/UI Designer &amp; Developer</title>
-    <meta name="description" content="Rishi Singla: UX/UI designer and developer in Ontario. Accessible, user-centred web design (WCAG 2.2 AA), front-end and full-stack development." />
-    <meta property="og:title" content="Rishi Singla — UX/UI Designer &amp; Developer" />
-    <meta property="og:description" content="UX/UI designer and developer building accessible, user-centred web products." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://rishisingla.me/" />
-    <meta property="og:image" content="https://rishisingla.me/Images/Rishi.jpg" />
-    <meta name="author" content="Rishi Singla" />
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rishi Singla — UX/UI Designer and Developer</title>
+  <meta name="description" content="Rishi Singla designs interfaces and writes the code that ships them. Two years of UX/UI design at ISED, WCAG 2.2 AA accessibility, front-end development. Looking for roles in the Greater Toronto Area.">
+  <meta name="author" content="Rishi Singla">
+  <meta property="og:title" content="Rishi Singla — UX/UI Designer and Developer">
+  <meta property="og:description" content="I design interfaces, then write the code that ships them.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rishisingla.me/">
+  <meta property="og:image" content="https://rishisingla.me/Images/SAWI.png">
+  <link rel="icon" type="image/png" href="Images/Memoji.png">
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/inspect.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- mobile specific metas
-    ================================================== -->
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <header class="top">
+    <a class="top__name" href="#main">Rishi Singla</a>
+    <nav aria-label="Main">
+      <ul class="top__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="Rishi's Resume.pdf">Resume <span class="sr">(PDF)</span></a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <!-- CSS
-    ================================================== -->
-    <link rel="stylesheet" href="css/styles.css" />
-    <link rel="stylesheet" href="css/vendor.css" />
-
-    <!-- script
-    ================================================== -->
-    <script defer src="js/vendor/fontawesome/all.min.js"></script>
-
-    <!-- favicons
-    ================================================== -->
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/Images/Memoji.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/Images/Memoji.png" />
-    <link rel="manifest" href="site.webmanifest" />
-
-  </head>
-
-  <body id="top" class="ss-preload">
-    <!-- preloader
-    ================================================== -->
-    <div id="preloader">
-      <div id="loader"></div>
-    </div>
-
-    <!-- header
-    ================================================== -->
-    <header class="s-header">
-      <div class="row s-header__nav-wrap">
-        <nav class="s-header__nav">
-          <ul>
-            <li class="current">
-              <a class="smoothscroll" href="#hero">Home</a>
-            </li>
-            <li><a class="smoothscroll" href="#about">About</a></li>
-            <li><a class="smoothscroll" href="#resume">Resume</a></li>
-            <li><a class="smoothscroll" href="#portfolio">Projects</a></li>
-            <li><a class="smoothscroll" href="#contact">Connect</a></li>
-            <li><a class="smoothscroll" href="projects/projects.html">Design process</a></li>
-          </ul>
-        </nav>
-      </div>
-      <!-- end row -->
-
-      <a class="s-header__menu-toggle" href="#0" title="Menu">
-        <span class="s-header__menu-icon"></span>
-      </a>
-    </header>
-    <!-- end s-header -->
-
-    <!-- hero
-    ================================================== -->
-    <section id="hero" class="s-hero target-section">
-      <div class="s-hero__bg rellax" data-rellax-speed="-7"></div>
-
-      <div class="row s-hero__content">
-        <div class="column">
-          <div class="s-hero__content-about">
-            <h1>I'm Rishi Singla.</h1>
-
-            <h3>
-              <a class="smoothscroll" href="#about"
-                >Start scrolling and learn more about me.</a
-              >
-            </h3>
-
-            <div class="s-hero__content-social">
-              <a href="https://github.com/RishiSingla04"
-                ><i class="fab fa-github" aria-hidden="true"></i
-              ></a>
-              <a href="http://www.linkedin.com/in/rs-rishi-singla"
-                ><i class="fab fa-linkedin" aria-hidden="true"></i
-              ></a>
-              <a href="https://www.figma.com/@RishiSingla"
-                ><i class="fab fa-figma" aria-hidden="true"></i
-              ></a>
-            </div>
-          </div>
-          <!-- end s-hero__content-about -->
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="hero__title">I design interfaces, then write the code that ships&nbsp;them.</h1>
+      <div class="hero__body">
+        <p class="hero__lede">
+          I'm a UX/UI designer and developer. For two years I've researched, designed and tested public services at Innovation, Science and Economic Development Canada, built to WCAG&nbsp;2.2&nbsp;AA.
+        </p>
+        <p class="hero__status">
+          Finishing Computer Science at the University of Ottawa, April 2027. Looking for UX engineering, design engineering and front-end roles in the Greater Toronto Area.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#work">See my work</a>
+          <a class="btn" href="mailto:Rs.Rishi.Singla@gmail.com">Email me</a>
         </div>
       </div>
-      <!-- s-hero__content -->
 
-      <div class="s-hero__scroll">
-        <a href="#about" class="s-hero__scroll-link smoothscroll">
-          <span class="scroll-arrow">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              style="fill: rgba(0, 0, 0, 1); transform:; -ms-filter:"
-            >
-              <path
-                d="M18.707 12.707L17.293 11.293 13 15.586 13 6 11 6 11 15.586 6.707 11.293 5.293 12.707 12 19.414z"
-              ></path>
-            </svg>
-          </span>
-          <span class="scroll-text">Scroll Down</span>
-        </a>
+      <div class="inspect">
+        <button type="button" class="inspect__toggle" id="inspect-toggle" aria-pressed="false" aria-describedby="inspect-hint">
+          <span class="inspect__switch" aria-hidden="true"></span>
+          <span class="inspect__label">Inspect this page</span>
+        </button>
+        <p class="inspect__hint" id="inspect-hint">Overlays the real contrast ratios, heading levels and keyboard tab order, measured live in your browser.</p>
+        <p class="sr" id="inspect-status" role="status" aria-live="polite"></p>
       </div>
-      <!-- s-hero__scroll -->
     </section>
-    <!-- end s-hero -->
 
-    <!-- about
-    ================================================== -->
-    <section id="about" class="s-about target-section">
-      <div class="row">
-        <div class="column large-3 tab-12">
-          <img class="s-about__pic" src="/Images/Rishi.jpg" alt="Portrait of Rishi Singla" />
-        </div>
-        <div class="column large-9 tab-12 s-about__content">
-          <h3>About Me</h3>
-          <p>
-            I'm an aspiring software engineer with hands-on experience in
-            full-stack development, Android applications, and UX design. Skilled
-            in both agile team settings and independent, research-driven design
-            projects. Proficient in Java, Python, SQL, and HTML/CSS, with a
-            strong passion for building accessible, user-focused technology
-            solutions. For the past two years I've been a student UX/UI designer at
-            Innovation, Science and Economic Development Canada (ISED), where I
-            research, design, prototype and test public-facing government
-            services to WCAG 2.2 AA.
-            <br />
-            I'm finishing my degree and looking for full-time roles in UX/UI
-            design, design engineering and software development in the Greater
-            Toronto Area. Let's connect.
+    <section id="work" class="work" aria-labelledby="work-title">
+      <h2 id="work-title" class="section-title">Selected work</h2>
+
+      <article class="case">
+        <a class="case__media" href="projects/projects.html" tabindex="-1" aria-hidden="true">
+          <img src="Images/SAWI.png" width="1916" height="1020" alt="" loading="lazy">
+        </a>
+        <div class="case__text">
+          <p class="case__org">ISED, Government of Canada</p>
+          <h3 class="case__title"><a href="projects/projects.html">Spectrum Auctions Website Improvement</a></h3>
+          <p class="case__summary">
+            Auction rules, timelines and documents were buried in long pages with inconsistent labels, and internal teams kept answering the same process questions. I helped restructure the site, prototype it in HTML and test it with 20 people.
           </p>
-
-          <hr />
-
-          <div class="row s-about__content-bottom">
-            <div class="column w-1000-stack">
-              <h3>Contact Details</h3>
-
-              <p>
-                Rishi Singla <br />
-                <a href="mailto:Rs.Rishi.Singla@gmail.com"
-                  >Rs.Rishi.Singla@gmail.com</a
-                >
-              </p>
-            </div>
-            <div class="column w-1000-stack">
-              <a href="/Rishi's Resume.pdf" class="btn btn--download">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  style="fill: rgba(0, 0, 0, 1); transform:; -ms-filter:"
-                >
-                  <path d="M12 16L16 11 13 11 13 4 11 4 11 11 8 11z"></path>
-                  <path
-                    d="M20,18H4v-7H2v7c0,1.103,0.897,2,2,2h16c1.103,0,2-0.897,2-2v-7h-2V18z"
-                  ></path>
-                </svg>
-                Download CV
-              </a>
-            </div>
-          </div>
+          <dl class="facts">
+            <div><dt>Role</dt><dd>Student UX/UI designer</dd></div>
+            <div><dt>Team</dt><dd>6 people</dd></div>
+            <div><dt>Timeline</dt><dd>Jan to Sep 2025</dd></div>
+            <div><dt>Output</dt><dd>50+ Figma screens, 4 HTML prototypes, usability report</dd></div>
+          </dl>
+          <p class="case__links">
+            <a href="projects/projects.html">Read the case study</a>
+            <a href="SAWI/auction-landing-page.html">Try the prototype</a>
+          </p>
         </div>
-      </div>
-      <!-- end row -->
+      </article>
+
+      <h3 class="subhead">Also built</h3>
+      <ul class="builds">
+        <li class="build">
+          <h4 class="build__name">Timesheet tracker</h4>
+          <p class="build__what">A no-login web app for someone who finds spreadsheets hard. They tap in their shifts, and it writes them into an existing Google Sheet in the exact table layout they already print.</p>
+          <p class="build__stack">HTML, JavaScript, Google Apps Script</p>
+        </li>
+        <li class="build">
+          <h4 class="build__name">Sales and inventory tracker</h4>
+          <p class="build__what">A shared app my family uses to record sales, track stock and profit, export to CSV and chart results over time.</p>
+          <p class="build__stack">Web app, PostgreSQL</p>
+        </li>
+        <li class="build">
+          <h4 class="build__name"><a href="https://skfb.ly/oCS9o">Cerberus Mars rover</a></h4>
+          <p class="build__what">A 3D rover and companion AI concept for WolfHacks 2021. Placed top 5.</p>
+          <p class="build__stack">3D modelling, Figma</p>
+        </li>
+        <li class="build">
+          <h4 class="build__name"><a href="https://github.com/RishiSingla04">Code on GitHub</a></h4>
+          <p class="build__what">Coursework and side projects in Java, Python and C++, including a hotel booking system, a maze solver and game logic for poker and Mastermind.</p>
+          <p class="build__stack">Java, Python, C++, SQL</p>
+        </li>
+      </ul>
     </section>
-    <!-- end s-about -->
 
-    <!-- resume
-    ================================================== -->
-    <section id="resume" class="s-resume target-section">
-      <div class="row s-resume__section">
-        <div class="column large-3 tab-12">
-          <h3 class="section-header-allcaps">Career</h3>
-        </div>
-        <div class="column large-9 tab-12">
-          <div class="resume-block">
-            <div class="resume-block__header">
-              <h4 class="h3">ISED, Government of Canada</h4>
-              <p class="resume-block__header-meta">
-                <span>Student UX/UI Designer</span>
-                <span class="resume-block__header-date">
-                  January 2025 - Present
-                </span>
-              </p>
-            </div>
-
-            <p>
-              Conducted <strong>user experience research</strong> through
-              <strong>stakeholder interviews</strong> and review of 30+ legacy
-              documents to identify pain points. <strong>Designed</strong> 50+
-              Figma prototypes and developed 4 HTML versions to test
-              <strong>accessibility and usability improvements.</strong> Co-led
-              <strong>planning and execution of usability testing</strong>
-              sessions with 20 participants to validate interface improvements.
-              Ensured all design outputs aligned with
-              <strong>WCAG 2.2 AA standard</strong>, supporting inclusive public
-              and internal access.
-            </p>
-            <a href="projects/projects.html"><button>Learn about the design process</button></a>
-          </div>
-          <!-- end resume-block -->
-
-          <div class="resume-block">
-            <div class="resume-block__header">
-              <h4 class="h3">ISED, Government of Canada</h4>
-              <p class="resume-block__header-meta">
-                <span>QA/QC Analyst (rotation)</span>
-                <span class="resume-block__header-date">
-                  September 2025 - December 2025
-                </span>
-              </p>
-            </div>
-
-            <p>
-              Helped <strong>design</strong> the
-              <strong>broadcast certificate renewal form</strong> with the
-              Design and Experimentation Centre of Expertise (DECoE), then moved to QA/QC to
-              <strong>write and run test cases</strong> for it against business
-              requirements. Co-led <strong>end-to-end testing</strong> through
-              delivery and ran <strong>accessibility testing with NVDA</strong>
-              to WCAG 2.2 AA.
-            </p>
-            
-          </div>
-          <!-- end resume-block -->
-
-          <div class="resume-block">
-            <div class="resume-block__header">
-              <h4 class="h3">City of Brampton</h4>
-              <p class="resume-block__header-meta">
-                <span>STEM Director</span>
-                <span class="resume-block__header-date">
-                  May 2023 - January 2024
-                </span>
-              </p>
-            </div>
-
-            <p>
-              <strong>Strategically planned, organized and executed</strong>
-              engaging programs, improving participant retention by 15%.
-              <strong>Led</strong> a team in developing and delivering STEM
-              programs that engaged over 100 participants.
-              <strong>Maintained</strong> compliance with safety protocols,
-              achieving a 100% safety record during the program.
-            </p>
-          </div>
-          <!-- end resume-block -->
-
-          <div class="resume-block">
-            <div class="resume-block__header">
-              <h4 class="h3">City of Brampton</h4>
-              <p class="resume-block__header-meta">
-                <span>Camp Leader</span>
-                <span class="resume-block__header-date">
-                  June 2022 - August 2022
-                </span>
-              </p>
-            </div>
-
-            <p>
-              Managed large camps while maintaining complete vigilance while on
-              duty and was prepared to respond to any emergency. Completed
-              administrative duties promptly (eg. attendance, incident/accident
-              reports, opening, and closing procedures). Made daily in-person
-              follow-ups with parents/guardians. Understood, adhered to, and
-              enforced Corporate Policies & Procedures, Confidentiality
-              Guidelines, Emergency Procedures, and Health and Safety Standards
-              for all participants and staff.
-            </p>
-          </div>
-          <!-- end resume-block -->
-
-          <div class="resume-block">
-            <div class="resume-block__header">
-              <h4 class="h3">City of Brampton</h4>
-              <p class="resume-block__header-meta">
-                <span>Shadow Senior</span>
-                <span class="resume-block__header-date">
-                  July 2022 - July 2022
-                </span>
-              </p>
-            </div>
-
-            <p>
-              Took on a leadership role and quickly learned new skills and
-              applied them to daily tasks, improving efficiency and
-              productivity. Carried out day-day-day duties accurately and
-              efficiently. Demonstrated respect, friendliness, and willingness
-              to help wherever needed.
-            </p>
-          </div>
-          <!-- end resume-block -->
-        </div>
-      </div>
-      <!-- s-resume__section -->
-
-      <div class="row s-resume__section">
-        <div class="column large-3 tab-12">
-          <h3 class="section-header-allcaps">Education</h3>
-        </div>
-        <div class="column large-9 tab-12">
-          <div class="resume-block">
-            <div class="resume-block__header">
-              <h4 class="h3">University of Ottawa</h4>
-              <p class="resume-block__header-meta">
-                <span>Honours B.S.c. with Major in Computer Science</span>
-                <span class="resume-block__header-date">
-                  Expected - April 2027
-                </span>
-              </p>
-            </div>
-
-            <p>
-              Currently attending The University of Ottawa for an Honours in
-              Bachelors of Science with a Major in Computer Science. Enrolled in
-              Computer Science, Computer Engineering, Software Engineering and
-              Entrepreneurial courses. Attained a 4.0 GPA in Introduction to
-              Computing, Software Engineering and Programming Paradigms.
-            </p>
-          </div>
-          <!-- end resume-block -->
-        </div>
-      </div>
-      <!-- s-resume__section -->
-
-      <div class="row s-resume__section">
-        <div class="column large-3 tab-12">
-          <h3 class="section-header-allcaps">Skills</h3>
-        </div>
-        <div class="column large-9 tab-12">
-          <div class="resume-block">
-            <p>
-              I am a team player with a strong background in programming and
-              graphics design. I am proficient with Python and Java with
-              experience in programming with HTML/CSS/JS and designing with
-              Figma and Tinkercad.
-            </p>
-
-            <ul class="skill-bars-fat">
-              <li>
-                <div class="progress percent80"></div>
-                <strong>Java</strong>
-              </li>
-              <li>
-                <div class="progress percent70"></div>
-                <strong>Python</strong>
-              </li>
-              <li>
-                <div class="progress percent70"></div>
-                <strong>HTML/CSS/JS</strong>
-              </li>
-              <li>
-                <div class="progress percent55"></div>
-                <strong>Figma</strong>
-              </li>
-              <li>
-                <div class="progress percent55"></div>
-                <strong>Tinkercad</strong>
-              </li>
+    <section id="experience" class="experience" aria-labelledby="exp-title">
+      <h2 id="exp-title" class="section-title">Experience</h2>
+      <ol class="timeline">
+        <li class="job">
+          <p class="job__when"><time datetime="2025-01">Jan 2025</time> to now</p>
+          <div class="job__body">
+            <h3 class="job__title">Student UX/UI Designer</h3>
+            <p class="job__org">ISED, Government of Canada, Ottawa</p>
+            <ul class="job__points">
+              <li><strong>SAWI:</strong> stakeholder interviews, a review of 30+ legacy documents, 50+ Figma screens and 4 HTML prototypes. Co-led usability testing with 20 participants.</li>
+              <li><strong>Broadcast certificate renewal form:</strong> helped design it with the Design and Experimentation Centre of Expertise (DECoE), then moved to QA/QC (Sep to Dec 2025) to write test cases, co-lead end-to-end testing and test it with the NVDA screen reader.</li>
+              <li><strong>Site Data Upload:</strong> redesigned two pages of the upload flow, from research to prototype. Not yet published.</li>
+              <li>Holds Secret-level security clearance.</li>
             </ul>
           </div>
-          <!-- end resume-block -->
-        </div>
-      </div>
-      <!-- s-resume__section -->
+        </li>
+        <li class="job">
+          <p class="job__when"><time datetime="2023-05">May 2023</time> to <time datetime="2024-01">Jan 2024</time></p>
+          <div class="job__body">
+            <h3 class="job__title">STEM Director</h3>
+            <p class="job__org">City of Brampton</p>
+            <ul class="job__points">
+              <li>Planned and ran STEM programs for 100+ participants and led the team delivering them. Retention went up 15%.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <p class="job__when"><time datetime="2022-06">Jun</time> to <time datetime="2022-08">Aug 2022</time></p>
+          <div class="job__body">
+            <h3 class="job__title">Camp Leader</h3>
+            <p class="job__org">City of Brampton</p>
+            <ul class="job__points">
+              <li>Ran large day camps, handled incident reporting and kept parents updated daily.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
     </section>
-    <!-- end s-resume -->
 
-    <!-- portfolio
-    ================================================== -->
-    <section id="portfolio" class="s-portfolio target-section">
-      <div class="row s-portfolio__header">
-        <div class="column large-12">
-          <h3>A Few Of My Projects</h3>
-          <p>Click on a tile to learn more about each project.</p>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title" class="section-title">About</h2>
+      <div class="about__grid">
+        <img class="about__photo" src="Images/Rishi.jpg" width="1244" height="1217" alt="Rishi Singla" loading="lazy">
+        <div class="about__text">
+          <p>I study Computer Science at the University of Ottawa and work as a designer, which means I usually understand both sides of a handoff. I like the part of a project where a Figma screen has to survive real HTML, real content and a screen reader.</p>
+          <p>Most of my work so far has been government services, where the users are everyone and accessibility isn't optional. I'm looking to bring that discipline to product teams in the GTA.</p>
+          <dl class="skills">
+            <div><dt>Design</dt><dd>User research, usability testing, information architecture, Figma prototyping, WCAG 2.2 AA</dd></div>
+            <div><dt>Build</dt><dd>HTML, CSS, JavaScript, Java, Python, SQL and PostgreSQL</dd></div>
+            <div><dt>Test</dt><dd>Test case design, end-to-end testing, NVDA and keyboard testing</dd></div>
+          </dl>
         </div>
       </div>
-
-      <div
-        class="row collapse block-large-1-4 block-medium-1-3 block-tab-1-2 block-500-stack folio-list"
-      >
-      <div class="column folio-item">
-          <a href="#modal-01" class="folio-item__thumb">
-            <img
-              src="Images/SAWI.png"
-              srcset="Images/SAWI.png 1x, 
-              Images/SAWI.png 2x"
-              alt="SAWI case study"
-            />
-          </a>
-        </div>
-
-        <div class="column folio-item">
-          <a href="#modal-03" class="folio-item__thumb">
-            <img
-              src="Images/Java-Projects.jpeg"
-              srcset="
-                Images/Java-Projects.jpeg 1x,
-                Images/Java-Projects.jpeg 2x
-              "
-              alt="Java projects"
-            />
-          </a>
-        </div>
-        <!-- end folio-item -->
-
-        <div class="column folio-item">
-          <a href="#modal-04" class="folio-item__thumb">
-            <img
-              src="Images/Python-Projects.jpeg"
-              srcset="
-                Images/Python-Projects.jpeg 1x,
-                Images/Python-Projects.jpeg 2x
-              "
-              alt="Python projects"
-            />
-          </a>
-        </div>
-        <!-- end folio-item -->
-
-        <div class="column folio-item">
-          <a href="#modal-05" class="folio-item__thumb">
-            <img
-              src="Images/C++-Projects.jpeg"
-              srcset="Images/C++-Projects.jpeg 1x, Images/C++-Projects.jpeg 2x"
-              alt="C++ projects"
-            />
-          </a>
-        </div>
-        <!-- end folio-item -->
-
-        <div class="column folio-item">
-          <a href="#modal-06" class="folio-item__thumb">
-            <img
-              src="Images/Figma-Projects.jpeg"
-              srcset="
-                Images/Figma-Projects.jpeg 1x,
-                Images/Figma-Projects.jpeg 2x
-              "
-              alt="Figma projects"
-            />
-          </a>
-        </div>
-        <!-- end folio-list -->
-
-        <div class="column folio-item">
-          <a href="#modal-07" class="folio-item__thumb">
-            <img
-              src="Images/3D-Design.jpeg"
-              srcset="Images/3D-Design.jpeg 1x, Images/3D-Design.jpeg 2x"
-              alt="3D design projects"
-            />
-          </a>
-        </div>
-        <!-- end folio-list -->
-      </div>
-
-      <!-- Modal Templates Popup
-        =========================================================== -->
-      
-        <div id="modal-01" hidden>
-        <div class="modal-popup">
-          <img src="Images/SAWI.png" alt="" />
-          <hr>
-          <div class="modal-popup__desc">
-            <h5>SAWI: Spectrum Auctions Website Improvement</h5>
-            <p>
-              UX/UI case study for ISED. Research with stakeholders, a new
-              information architecture, 50+ Figma screens, 4 HTML prototypes
-              and usability testing with 20 participants, built to WCAG 2.2 AA.
-            </p>
-            <ul class="modal-popup__cat">
-              <li>UX Research</li>
-              <li>UI Design</li>
-              <li>Accessibility</li>
-            </ul>
-          </div>
-
-          <a href="projects/projects.html" class="modal-popup__details"
-            >Read the case study</a
-          >
-        </div>
-      </div>
-
-      <div id="modal-03" hidden>
-        <div class="modal-popup">
-          <img src="Images/Java-Projects.jpeg" alt="" />
-
-          <div class="modal-popup__desc">
-            <h5>Java Projects</h5>
-            <p>Some of my java projects.</p>
-            <ul class="modal-popup__cat">
-              <li>Java</li>
-            </ul>
-          </div>
-
-          <a
-            href="https://github.com/stars/RishiSingla04/lists/java-projects"
-            class="modal-popup__details"
-            >Project link</a
-          >
-        </div>
-      </div>
-      <!-- end modal -->
-
-      <div id="modal-04" hidden>
-        <div class="modal-popup">
-          <img src="Images/Python-Projects.jpeg" alt="" />
-
-          <div class="modal-popup__desc">
-            <h5>Python Projects</h5>
-            <p>Some of my python projects.</p>
-            <ul class="modal-popup__cat">
-              <li>Python</li>
-            </ul>
-          </div>
-
-          <a
-            href="https://github.com/stars/RishiSingla04/lists/python-projects"
-            class="modal-popup__details"
-            >Project link</a
-          >
-        </div>
-      </div>
-      <!-- end modal -->
-
-      <div id="modal-05" hidden>
-        <div class="modal-popup">
-          <img src="Images/C++-Projects.jpeg" alt="" />
-
-          <div class="modal-popup__desc">
-            <h5>C++ Projects</h5>
-            <p>
-              Some of my C++ projects, including; a two way intersection with a
-              railroad crossing.
-            </p>
-            <ul class="modal-popup__cat">
-              <li>C++</li>
-            </ul>
-          </div>
-
-          <a
-            href="https://github.com/stars/RishiSingla04/lists/c-projects"
-            class="modal-popup__details"
-            >Project link</a
-          >
-        </div>
-      </div>
-      <!-- end modal -->
-
-      <div id="modal-06" hidden>
-        <div class="modal-popup">
-          <img src="Images/Figma-Projects.jpeg" alt="" />
-
-          <div class="modal-popup__desc">
-            <h5>Figma Projects</h5>
-            <p>
-              Some of my figma projects, including; Pathify - an app designed to
-              guide students from the change between secondary school to
-              university, and the AI software for Cerberus - a rover designed
-              for Mars.
-            </p>
-            <ul class="modal-popup__cat">
-              <li>App Design</li>
-            </ul>
-          </div>
-
-          <a
-            href="https://www.figma.com/@RishiSingla"
-            class="modal-popup__details"
-            >Project link</a
-          >
-        </div>
-      </div>
-      <!-- end modal -->
-
-      <div id="modal-07" hidden>
-        <div class="modal-popup">
-          <img src="Images/3D-Design.jpeg" alt="" />
-
-          <div class="modal-popup__desc">
-            <h5>3D Projects</h5>
-            <p>
-              Cerberus, a rover designed to act as a companion on Mars. Cerberus
-              was a design for the Wolfhacks Hackathon 2021. Cerberus' design
-              placed top 5 in the hackathon.
-            </p>
-            <ul class="modal-popup__cat">
-              <li>3D Design</li>
-            </ul>
-          </div>
-
-          <a href="https://skfb.ly/oCS9o" class="modal-popup__details"
-            >Project link</a
-          >
-        </div>
-      </div>
-      <!-- end modal -->
     </section>
-    <!-- end s-portfolio -->
+  </main>
 
-    <!-- contact
-    ================================================== -->
-    <section id="contact" class="s-contact target-section">
-      <div class="row s-contact__header">
-        <div class="column large-12">
-          <h3 class="section-header-allcaps">Connect</h3>
-        </div>
-      </div>
-
-      <div class="row s-contact__content">
-        <div class="column large-7 medium-12">
-          <h4 class="huge-text">Looking for an Intern? Let's connect!</h4>
-        </div>
-
-        <div class="column large-4 medium-12">
-          <div class="row contact-infos">
-            <div class="column large-12 medium-6 tab-12">
-              <div class="contact-block">
-                <h5 class="contact-block__header">Email</h5>
-                <p class="contact-block__content">
-                  <a class="mailtoui" href="mailto:Rs.Rishi.Singla@gmail.com"
-                    >Rs.Rishi.Singla@gmail.com</a
-                  >
-                </p>
-              </div>
-              <!-- end contact-block -->
-            </div>
-
-            <div class="column large-12">
-              <a
-                href="mailto:Rs.Rishi.Singla@gmail.com"
-                class="mailtoui btn btn--primary h-full-width"
-                >Let's Talk</a
-              >
-            </div>
-          </div>
-          <!-- end contact-infos -->
-        </div>
-      </div>
-      <!-- s-contact__content -->
-    </section>
-    <!-- end s-contact -->
-
-    <!-- footer
-    ================================================== -->
-    <footer class="s-footer">
-      <div class="row">
-        <div
-          class="column large-4 medium-6 w-1000-stack s-footer__social-block"
-        >
-          <ul class="s-footer__social">
-            <li>
-              <a href="https://github.com/RishiSingla04"
-                ><i class="fab fa-github" aria-hidden="true"></i
-              ></a>
-            </li>
-            <li>
-              <a href="http://www.linkedin.com/in/rs-rishi-singla"
-                ><i class="fab fa-linkedin-in" aria-hidden="true"></i
-              ></a>
-            </li>
-            <li>
-              <a href="https://www.figma.com/@RishiSingla"
-                ><i class="fab fa-figma" aria-hidden="true"></i
-              ></a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="column large-7 medium-6 w-1000-stack ss-copyright">
-          <span>© Copyright Ceevee 2021</span>
-          <span
-            >Design by
-            <a href="https://www.styleshout.com/">StyleShout</a></span
-          >
-        </div>
-      </div>
-
-      <div class="ss-go-top">
-        <a class="smoothscroll" title="Back to Top" href="#top">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-            <path d="M6 4h12v2H6zm5 10v6h2v-6h5l-6-6-6 6z" />
-          </svg>
-        </a>
-      </div>
-      <!-- end ss-go-top -->
-    </footer>
-
-    <!-- Java Script
-    ================================================== -->
-    <script src="js/plugins.js"></script>
-    <script src="js/main.js"></script>
-  </body>
+  <footer class="foot" id="contact">
+    <h2 class="foot__title">Let's talk.</h2>
+    <p class="foot__mail"><a href="mailto:Rs.Rishi.Singla@gmail.com">Rs.Rishi.Singla@gmail.com</a></p>
+    <ul class="foot__links">
+      <li><a href="https://www.linkedin.com/in/rs-rishi-singla">LinkedIn</a></li>
+      <li><a href="https://github.com/RishiSingla04">GitHub</a></li>
+      <li><a href="https://www.figma.com/@RishiSingla">Figma</a></li>
+      <li><a href="Rishi's Resume.pdf">Resume <span class="sr">(PDF)</span></a></li>
+    </ul>
+    <p class="foot__note">Hand-built with HTML, CSS and a little JavaScript. No template, no tracking.</p>
+  </footer>
+</body>
 </html>
