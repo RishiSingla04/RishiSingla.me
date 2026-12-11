@@ -7,20 +7,19 @@
   <meta name="description" content="Rishi Singla designs interfaces and writes the code that ships them. Two years of UX/UI design at ISED, WCAG 2.2 AA accessibility, front-end development. Looking for roles in the Greater Toronto Area.">
   <meta name="author" content="Rishi Singla">
   <meta property="og:title" content="Rishi Singla — UX/UI Designer and Developer">
-  <meta property="og:description" content="I design interfaces, then write the code that ships them.">
+  <meta property="og:description" content="UX/UI designer and developer. Two years designing and testing public services at ISED.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rishisingla.me/">
   <meta property="og:image" content="https://rishisingla.me/Images/SAWI.png">
   <link rel="icon" type="image/png" href="Images/Memoji.png">
   <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
-  <script defer src="assets/inspect.js"></script>
+  <script defer src="assets/compare.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="top">
-    <a class="top__name" href="#main">Rishi Singla</a>
     <nav aria-label="Main">
       <ul class="top__links">
         <li><a href="#work">Work</a></li>
@@ -33,10 +32,11 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <h1 id="hero-title" class="hero__title">I design interfaces, then write the code that ships&nbsp;them.</h1>
+      <h1 id="hero-title" class="hero__title">Rishi Singla</h1>
+      <p class="hero__role">UX/UI designer and developer</p>
       <div class="hero__body">
         <p class="hero__lede">
-          I'm a UX/UI designer and developer. For two years I've researched, designed and tested public services at Innovation, Science and Economic Development Canada, built to WCAG&nbsp;2.2&nbsp;AA.
+          For two years I've researched, designed and tested public services at Innovation, Science and Economic Development Canada, then prototyped them in code, to WCAG&nbsp;2.2&nbsp;AA.
         </p>
         <p class="hero__status">
           Finishing Computer Science at the University of Ottawa, April 2027. Looking for UX engineering, design engineering and front-end roles in the Greater Toronto Area.
@@ -46,24 +46,27 @@
           <a class="btn" href="mailto:Rs.Rishi.Singla@gmail.com">Email me</a>
         </div>
       </div>
-
-      <div class="inspect">
-        <button type="button" class="inspect__toggle" id="inspect-toggle" aria-pressed="false" aria-describedby="inspect-hint">
-          <span class="inspect__switch" aria-hidden="true"></span>
-          <span class="inspect__label">Inspect this page</span>
-        </button>
-        <p class="inspect__hint" id="inspect-hint">Overlays the real contrast ratios, heading levels and keyboard tab order, measured live in your browser.</p>
-        <p class="sr" id="inspect-status" role="status" aria-live="polite"></p>
-      </div>
     </section>
 
     <section id="work" class="work" aria-labelledby="work-title">
       <h2 id="work-title" class="section-title">Selected work</h2>
 
       <article class="case">
-        <a class="case__media" href="projects/projects.html" tabindex="-1" aria-hidden="true">
-          <img src="Images/SAWI.png" width="1916" height="1020" alt="" loading="lazy">
-        </a>
+        <figure class="compare" data-compare>
+          <div class="compare__stage">
+            <img class="compare__img" src="Images/sawi-after.png" width="1600" height="1000" alt="After: the redesigned Spectrum auctions landing page." loading="lazy">
+            <div class="compare__before">
+              <img class="compare__img" src="Images/sawi-before.png" width="1600" height="1000" alt="Before: the original Spectrum auctions page." loading="lazy">
+            </div>
+            <span class="compare__tag compare__tag--before" aria-hidden="true">Before</span>
+            <span class="compare__tag compare__tag--after" aria-hidden="true">After</span>
+            <div class="compare__handle" aria-hidden="true">
+              <svg class="compare__grip" viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <input class="compare__range" type="range" min="0" max="100" value="50" step="1" aria-label="Compare before and after. Left shows more of the original page, right shows more of the redesign.">
+          </div>
+          <figcaption class="compare__caption">The Spectrum auctions page before and after the redesign. Drag the handle, or use the arrow keys.</figcaption>
+        </figure>
         <div class="case__text">
           <p class="case__org">ISED, Government of Canada</p>
           <h3 class="case__title"><a href="projects/projects.html">Spectrum Auctions Website Improvement</a></h3>
