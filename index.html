@@ -1,182 +1,256 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rishi Singla — UX/UI Designer and Developer</title>
-  <meta name="description" content="Rishi Singla designs interfaces and writes the code that ships them. Two years of UX/UI design at ISED, WCAG 2.2 AA accessibility, front-end development. Looking for roles in the Greater Toronto Area.">
+  <meta name="description" content="Rishi Singla designs interfaces and writes the code behind them. Two years of UX/UI design at ISED, WCAG 2.2 AA accessibility, front-end development. Looking for roles in the Greater Toronto Area.">
   <meta name="author" content="Rishi Singla">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="dark light">
   <meta property="og:title" content="Rishi Singla — UX/UI Designer and Developer">
   <meta property="og:description" content="UX/UI designer and developer. Two years designing and testing public services at ISED.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rishisingla.me/">
   <meta property="og:image" content="https://rishisingla.me/Images/SAWI.png">
   <link rel="icon" type="image/png" href="Images/Memoji.png">
+  <link rel="preload" href="assets/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/site.css">
   <script defer src="assets/compare.js"></script>
+  <script defer src="assets/page.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="top">
+  <header class="tabs">
     <nav aria-label="Main">
-      <ul class="top__links">
-        <li><a href="#work">Work</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="Rishi's Resume.pdf">Resume <span class="sr">(PDF)</span></a></li>
+      <ul class="tabs__list">
+        <li><a class="tab" href="#work">work<span class="ext">.md</span></a></li>
+        <li><a class="tab" href="#experience">experience<span class="ext">.log</span></a></li>
+        <li><a class="tab" href="#about">about<span class="ext">.json</span></a></li>
+        <li><a class="tab" href="Rishi's%20Resume.pdf">resume<span class="ext">.pdf</span></a></li>
       </ul>
     </nav>
+    <button type="button" class="theme" id="theme-toggle">Light theme</button>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" id="top" aria-labelledby="hero-title">
       <h1 id="hero-title" class="hero__title">Rishi Singla</h1>
-      <p class="hero__role">UX/UI designer and developer</p>
-      <div class="hero__body">
-        <p class="hero__lede">
-          For two years I've researched, designed and tested public services at Innovation, Science and Economic Development Canada, then prototyped them in code, to WCAG&nbsp;2.2&nbsp;AA.
-        </p>
-        <p class="hero__status">
-          Finishing Computer Science at the University of Ottawa, April 2027. Looking for UX engineering, design engineering and front-end roles in the Greater Toronto Area.
-        </p>
-        <div class="hero__actions">
-          <a class="btn btn--solid" href="#work">See my work</a>
-          <a class="btn" href="mailto:Rs.Rishi.Singla@gmail.com">Email me</a>
+      <div class="hero__grid">
+        <div class="hero__body">
+          <p class="hero__role"><span class="kw">const</span> <span class="fn">role</span> <span class="op">=</span> <span class="str">"UX/UI designer and developer"</span><span class="op">;</span></p>
+          <p class="hero__lede">For two years I've researched, designed and tested public services at Innovation, Science and Economic Development Canada, then prototyped them in code.</p>
+          <p class="hero__status">Finishing Computer Science at the University of Ottawa, April 2027. Open to UX, front-end and security roles in the Greater Toronto Area.</p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#work">See my work</a>
+            <a class="btn" href="mailto:Rs.Rishi.Singla@gmail.com">Email me</a>
+          </div>
+        </div>
+
+        <div class="lens" data-lens>
+          <h2 class="lens__title" id="lens-title">One sign-in form, seen three ways</h2>
+          <div class="lens__tabs" role="tablist" aria-labelledby="lens-title">
+            <button type="button" role="tab" id="t-design" aria-controls="p-design" aria-selected="true" class="lens__tab lens__tab--design">Design</button>
+            <button type="button" role="tab" id="t-code" aria-controls="p-code" aria-selected="false" class="lens__tab lens__tab--code">Code</button>
+            <button type="button" role="tab" id="t-secure" aria-controls="p-secure" aria-selected="false" class="lens__tab lens__tab--secure">Security</button>
+          </div>
+          <div class="lens__panels">
+          <div role="tabpanel" id="p-design" aria-labelledby="t-design" class="lens__panel lens__panel--design">
+            <div class="mock" aria-hidden="true">
+              <div class="mock__field"><span>Email</span><i>sam@example.com</i></div>
+              <div class="mock__field mock__field--bad"><span>Password</span><i>••••••••••</i></div>
+              <p class="mock__error">Email or password doesn't match. Try again or reset your password.</p>
+              <div class="mock__btn mock__btn--main">Sign in</div>
+              <div class="mock__btn mock__btn--key">Use a passkey instead</div>
+              <b class="spec spec--h">48</b>
+            </div>
+            <ul class="notes">
+              <li>Labels stay visible while you type.</li>
+              <li>Both buttons are 48 px tall, easy to hit with a thumb.</li>
+              <li>The error says what to do next.</li>
+            </ul>
+          </div>
+          <div role="tabpanel" id="p-code" aria-labelledby="t-code" class="lens__panel lens__panel--code">
+            <pre class="code" tabindex="0" aria-label="HTML for the sign-in form"><code><span class="op">&lt;</span><span class="kw">label</span> <span class="fn">for</span>=<span class="str">"email"</span><span class="op">&gt;</span>Email<span class="op">&lt;/</span><span class="kw">label</span><span class="op">&gt;</span>
+<span class="op">&lt;</span><span class="kw">input</span> <span class="fn">id</span>=<span class="str">"email"</span> <span class="fn">type</span>=<span class="str">"email"</span>
+  <span class="fn">autocomplete</span>=<span class="str">"username webauthn"</span><span class="op">&gt;</span>
+
+<span class="op">&lt;</span><span class="kw">label</span> <span class="fn">for</span>=<span class="str">"pw"</span><span class="op">&gt;</span>Password<span class="op">&lt;/</span><span class="kw">label</span><span class="op">&gt;</span>
+<span class="op">&lt;</span><span class="kw">input</span> <span class="fn">id</span>=<span class="str">"pw"</span> <span class="fn">type</span>=<span class="str">"password"</span>
+  <span class="fn">autocomplete</span>=<span class="str">"current-password"</span>
+  <span class="fn">aria-invalid</span>=<span class="str">"true"</span>
+  <span class="fn">aria-describedby</span>=<span class="str">"error"</span><span class="op">&gt;</span>
+
+<span class="op">&lt;</span><span class="kw">p</span> <span class="fn">id</span>=<span class="str">"error"</span> <span class="fn">role</span>=<span class="str">"alert"</span><span class="op">&gt;</span>
+  Email or password doesn't match.
+<span class="op">&lt;/</span><span class="kw">p</span><span class="op">&gt;</span></code></pre>
+            <ul class="notes">
+              <li>Password managers can fill both fields.</li>
+              <li>Screen readers announce the error when it appears.</li>
+            </ul>
+          </div>
+          <div role="tabpanel" id="p-secure" aria-labelledby="t-secure" class="lens__panel lens__panel--secure">
+            <div class="mock" aria-hidden="true">
+              <div class="mock__field"><span>Email</span><i>sam@example.com</i></div>
+              <div class="mock__field mock__field--bad"><span>Password</span><i>••••••••••</i></div>
+              <p class="mock__error">Email or password doesn't match. Try again or reset your password.</p>
+              <div class="mock__btn mock__btn--main">Sign in</div>
+              <div class="mock__btn mock__btn--key">Use a passkey instead</div>
+              <b class="pin pin--1">1</b><b class="pin pin--2">2</b><b class="pin pin--3">3</b>
+            </div>
+            <ol class="notes notes--num">
+              <li>The error never says which field was wrong, so nobody can test which accounts exist.</li>
+              <li>Repeated failures slow the form down, which stops guessing without locking people out.</li>
+              <li>A passkey only works on the real site, so a fake one can't steal it.</li>
+            </ol>
+          </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="work" class="work" aria-labelledby="work-title">
-      <h2 id="work-title" class="section-title">Selected work</h2>
+    <section id="work" class="section" aria-labelledby="work-title">
+      <h2 id="work-title" class="section-title"><span class="md" aria-hidden="true">##</span> Selected work</h2>
 
       <article class="case">
         <figure class="compare" data-compare>
-          <div class="compare__stage">
-            <img class="compare__img" src="Images/sawi-after.png" width="1600" height="1000" alt="After: the redesigned Spectrum auctions landing page." loading="lazy">
-            <div class="compare__before">
-              <img class="compare__img" src="Images/sawi-before.png" width="1600" height="1000" alt="Before: the original Spectrum auctions page." loading="lazy">
+          <div class="window">
+            <div class="window__bar" aria-hidden="true">
+              <span class="window__dots"></span>
+              <span class="window__path">Spectrum auctions, canada.ca</span>
             </div>
-            <span class="compare__tag compare__tag--before" aria-hidden="true">Before</span>
-            <span class="compare__tag compare__tag--after" aria-hidden="true">After</span>
-            <div class="compare__handle" aria-hidden="true">
-              <svg class="compare__grip" viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="compare__stage">
+              <img class="compare__img" src="Images/sawi-after.png" width="1600" height="1000" alt="After: the redesigned Spectrum auctions landing page." loading="lazy">
+              <div class="compare__before">
+                <img class="compare__img" src="Images/sawi-before.png" width="1600" height="1000" alt="Before: the original Spectrum auctions page." loading="lazy">
+              </div>
+              <span class="compare__tag compare__tag--before" aria-hidden="true">before</span>
+              <span class="compare__tag compare__tag--after" aria-hidden="true">after</span>
+              <div class="compare__handle" aria-hidden="true">
+                <svg class="compare__grip" viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <input class="compare__range" type="range" min="0" max="100" value="50" step="1" aria-label="Compare before and after. Left shows more of the original page, right shows more of the redesign.">
             </div>
-            <input class="compare__range" type="range" min="0" max="100" value="50" step="1" aria-label="Compare before and after. Left shows more of the original page, right shows more of the redesign.">
           </div>
           <figcaption class="compare__caption">The Spectrum auctions page before and after the redesign. Drag the handle, or use the arrow keys.</figcaption>
         </figure>
+
         <div class="case__text">
           <p class="case__org">ISED, Government of Canada</p>
           <h3 class="case__title"><a href="projects/projects.html">Spectrum Auctions Website Improvement</a></h3>
           <p class="case__summary">
             Auction rules, timelines and documents were buried in long pages with inconsistent labels, and internal teams kept answering the same process questions. I helped restructure the site, prototype it in HTML and test it with 20 people.
           </p>
-          <dl class="facts">
-            <div><dt>Role</dt><dd>Student UX/UI designer</dd></div>
-            <div><dt>Team</dt><dd>6 people</dd></div>
-            <div><dt>Timeline</dt><dd>Jan to Sep 2025</dd></div>
-            <div><dt>Output</dt><dd>50+ Figma screens, 4 HTML prototypes, usability report</dd></div>
-          </dl>
           <p class="case__links">
-            <a href="projects/projects.html">Read the case study</a>
-            <a href="SAWI/auction-landing-page.html">Try the prototype</a>
+            <a class="btn btn--solid" href="projects/projects.html">Read the case study</a>
+            <a class="btn" href="SAWI/auction-landing-page.html">Try the prototype</a>
           </p>
+          <dl class="json" aria-label="Project facts">
+            <div><dt>role</dt><dd class="str">Student UX/UI designer</dd></div>
+            <div><dt>team</dt><dd class="num">6</dd></div>
+            <div><dt>timeline</dt><dd class="str">Jan to Sep 2025</dd></div>
+            <div><dt>output</dt><dd class="str">50+ Figma screens, 4 HTML prototypes, usability report</dd></div>
+          </dl>
         </div>
       </article>
 
-      <h3 class="subhead">Also built</h3>
-      <ul class="builds">
-        <li class="build">
-          <h4 class="build__name">Timesheet tracker</h4>
-          <p class="build__what">A no-login web app for someone who finds spreadsheets hard. They tap in their shifts, and it writes them into an existing Google Sheet in the exact table layout they already print.</p>
-          <p class="build__stack">HTML, JavaScript, Google Apps Script</p>
+      <h3 class="subhead"><span class="md" aria-hidden="true">###</span> Also built</h3>
+      <ul class="repos">
+        <li class="repo">
+          <h4 class="repo__name">timesheet-tracker</h4>
+          <p class="repo__what">A no-login web app for someone who finds spreadsheets hard. They tap in their shifts, and it writes them into an existing Google Sheet in the exact table layout they already print.</p>
+          <p class="repo__stack"><span class="lang lang--js">JavaScript</span><span class="lang lang--gas">Apps Script</span></p>
         </li>
-        <li class="build">
-          <h4 class="build__name">Sales and inventory tracker</h4>
-          <p class="build__what">A shared app my family uses to record sales, track stock and profit, export to CSV and chart results over time.</p>
-          <p class="build__stack">Web app, PostgreSQL</p>
+        <li class="repo">
+          <h4 class="repo__name">sales-tracker</h4>
+          <p class="repo__what">A shared web app for my family to record sales, track stock and profit, export to CSV and chart results over time.</p>
+          <p class="repo__stack"><span class="lang lang--sql">PostgreSQL</span></p>
         </li>
-        <li class="build">
-          <h4 class="build__name"><a href="https://skfb.ly/oCS9o">Cerberus Mars rover</a></h4>
-          <p class="build__what">A 3D rover and companion AI concept for WolfHacks 2021. Placed top 5.</p>
-          <p class="build__stack">3D modelling, Figma</p>
+        <li class="repo">
+          <h4 class="repo__name"><a href="https://skfb.ly/oCS9o">cerberus-mars-rover</a></h4>
+          <p class="repo__what">A 3D rover and companion AI concept for WolfHacks 2021. Placed top 5.</p>
+          <p class="repo__stack"><span class="lang lang--3d">3D modelling</span><span class="lang lang--fig">Figma</span></p>
         </li>
-        <li class="build">
-          <h4 class="build__name"><a href="https://github.com/RishiSingla04">Code on GitHub</a></h4>
-          <p class="build__what">Coursework and side projects in Java, Python and C++, including a hotel booking system, a maze solver and game logic for poker and Mastermind.</p>
-          <p class="build__stack">Java, Python, C++, SQL</p>
+        <li class="repo">
+          <h4 class="repo__name"><a href="https://github.com/RishiSingla04/HotelsRUs">hotel-booking</a></h4>
+          <p class="repo__what">A booking site with separate interfaces for customers and administrators. Schema changes and indexing cut data retrieval time by 20%.</p>
+          <p class="repo__stack"><span class="lang lang--java">Java</span><span class="lang lang--sql">PostgreSQL</span></p>
         </li>
       </ul>
     </section>
 
-    <section id="experience" class="experience" aria-labelledby="exp-title">
-      <h2 id="exp-title" class="section-title">Experience</h2>
-      <ol class="timeline">
-        <li class="job">
-          <p class="job__when"><time datetime="2025-01">Jan 2025</time> to now</p>
-          <div class="job__body">
-            <h3 class="job__title">Student UX/UI Designer</h3>
-            <p class="job__org">ISED, Government of Canada, Ottawa</p>
-            <ul class="job__points">
-              <li><strong>SAWI:</strong> stakeholder interviews, a review of 30+ legacy documents, 50+ Figma screens and 4 HTML prototypes. Co-led usability testing with 20 participants.</li>
-              <li><strong>Broadcast certificate renewal form:</strong> helped design it with the Design and Experimentation Centre of Expertise (DECoE), then moved to QA/QC (Sep to Dec 2025) to write test cases, co-lead end-to-end testing and test it with the NVDA screen reader.</li>
-              <li><strong>Site Data Upload:</strong> redesigned two pages of the upload flow, from research to prototype. Not yet published.</li>
-              <li>Holds Secret-level security clearance.</li>
-            </ul>
-          </div>
+    <section id="experience" class="section" aria-labelledby="exp-title">
+      <h2 id="exp-title" class="section-title"><span class="md" aria-hidden="true">##</span> Experience</h2>
+      <ol class="log">
+        <li class="commit commit--head">
+          <p class="commit__meta"><span class="commit__ref">HEAD</span> <time datetime="2025-01">Jan 2025</time> to now</p>
+          <h3 class="commit__title">Student UX/UI Designer</h3>
+          <p class="commit__org">ISED, Government of Canada, Ottawa</p>
+          <ul class="commit__points">
+            <li><strong>SAWI:</strong> stakeholder interviews, a review of 30+ legacy documents, 50+ Figma screens and 4 HTML prototypes. Co-led usability testing with 20 participants.</li>
+            <li><strong>Broadcast certificate renewal form:</strong> helped design it with the Design and Experimentation Centre of Expertise (DECoE), then moved to QA/QC (Sep to Dec 2025) to write test cases, co-lead end-to-end testing and test it with the NVDA screen reader.</li>
+            <li><strong>Site Data Upload:</strong> redesigned two pages of the upload flow, from research to prototype. Not yet published.</li>
+            <li>Holds Secret-level security clearance.</li>
+          </ul>
         </li>
-        <li class="job">
-          <p class="job__when"><time datetime="2023-05">May 2023</time> to <time datetime="2024-01">Jan 2024</time></p>
-          <div class="job__body">
-            <h3 class="job__title">STEM Director</h3>
-            <p class="job__org">City of Brampton</p>
-            <ul class="job__points">
-              <li>Planned and ran STEM programs for 100+ participants and led the team delivering them. Retention went up 15%.</li>
-            </ul>
-          </div>
+        <li class="commit">
+          <p class="commit__meta"><time datetime="2023-05">May 2023</time> to <time datetime="2024-01">Jan 2024</time></p>
+          <h3 class="commit__title">STEM Director</h3>
+          <p class="commit__org">City of Brampton</p>
+          <ul class="commit__points">
+            <li>Planned and ran STEM programs for 100+ participants and led the team delivering them. Retention went up 15%.</li>
+          </ul>
         </li>
-        <li class="job">
-          <p class="job__when"><time datetime="2022-06">Jun</time> to <time datetime="2022-08">Aug 2022</time></p>
-          <div class="job__body">
-            <h3 class="job__title">Camp Leader</h3>
-            <p class="job__org">City of Brampton</p>
-            <ul class="job__points">
-              <li>Ran large day camps, handled incident reporting and kept parents updated daily.</li>
-            </ul>
-          </div>
+        <li class="commit">
+          <p class="commit__meta"><time datetime="2022-09">Sep 2022</time></p>
+          <h3 class="commit__title">Started Computer Science</h3>
+          <p class="commit__org">University of Ottawa, graduating April 2027</p>
+        </li>
+        <li class="commit">
+          <p class="commit__meta"><time datetime="2022-06">Jun</time> to <time datetime="2022-08">Aug 2022</time></p>
+          <h3 class="commit__title">Camp Leader</h3>
+          <p class="commit__org">City of Brampton</p>
+          <ul class="commit__points">
+            <li>Ran large day camps, handled incident reporting and kept parents updated daily.</li>
+          </ul>
         </li>
       </ol>
     </section>
 
-    <section id="about" class="about" aria-labelledby="about-title">
-      <h2 id="about-title" class="section-title">About</h2>
+    <section id="about" class="section" aria-labelledby="about-title">
+      <h2 id="about-title" class="section-title"><span class="md" aria-hidden="true">##</span> About</h2>
       <div class="about__grid">
         <img class="about__photo" src="Images/Rishi.jpg" width="1244" height="1217" alt="Rishi Singla" loading="lazy">
         <div class="about__text">
           <p>I study Computer Science at the University of Ottawa and work as a designer, which means I usually understand both sides of a handoff. I like the part of a project where a Figma screen has to survive real HTML, real content and a screen reader.</p>
           <p>Most of my work so far has been government services, where the users are everyone and accessibility isn't optional. I'm looking to bring that discipline to product teams in the GTA.</p>
-          <dl class="skills">
-            <div><dt>Design</dt><dd>User research, usability testing, information architecture, Figma prototyping, WCAG 2.2 AA</dd></div>
-            <div><dt>Build</dt><dd>HTML, CSS, JavaScript, Java, Python, SQL and PostgreSQL</dd></div>
-            <div><dt>Test</dt><dd>Test case design, end-to-end testing, NVDA and keyboard testing</dd></div>
+          <dl class="json json--arrays" aria-label="Skills">
+            <div><dt>design</dt><dd>User research, usability testing, information architecture, Figma prototyping, WCAG 2.2 AA</dd></div>
+            <div><dt>build</dt><dd>HTML, CSS, JavaScript, Java, Python, SQL, PostgreSQL</dd></div>
+            <div><dt>test</dt><dd>Test case design, end-to-end testing, NVDA and keyboard testing</dd></div>
           </dl>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="foot" id="contact">
-    <h2 class="foot__title">Let's talk.</h2>
-    <p class="foot__mail"><a href="mailto:Rs.Rishi.Singla@gmail.com">Rs.Rishi.Singla@gmail.com</a></p>
-    <ul class="foot__links">
-      <li><a href="https://www.linkedin.com/in/rs-rishi-singla">LinkedIn</a></li>
-      <li><a href="https://github.com/RishiSingla04">GitHub</a></li>
-      <li><a href="https://www.figma.com/@RishiSingla">Figma</a></li>
-      <li><a href="Rishi's Resume.pdf">Resume <span class="sr">(PDF)</span></a></li>
-    </ul>
-    <p class="foot__note">Hand-built with HTML, CSS and a little JavaScript. No template, no tracking.</p>
+  <footer class="term" id="contact">
+    <div class="term__inner">
+      <h2 class="term__title">Let's talk.</h2>
+      <p class="term__mail"><a href="mailto:Rs.Rishi.Singla@gmail.com">Rs.Rishi.Singla@gmail.com</a></p>
+      <ul class="term__links">
+        <li><a href="https://www.linkedin.com/in/rs-rishi-singla">LinkedIn</a></li>
+        <li><a href="https://github.com/RishiSingla04">GitHub</a></li>
+        <li><a href="https://www.figma.com/@RishiSingla">Figma</a></li>
+        <li><a href="Rishi's%20Resume.pdf">Resume <span class="sr">(PDF)</span></a></li>
+      </ul>
+      <p class="term__note">Hand-built with HTML, CSS and a little JavaScript. This page sets no cookies, loads nothing from other sites, and uses a Content Security Policy to block anything that tries.</p>
+    </div>
   </footer>
+
 </body>
 </html>
