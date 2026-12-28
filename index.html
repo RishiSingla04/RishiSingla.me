@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="assets/site.css">
   <script defer src="assets/compare.js"></script>
   <script defer src="assets/page.js"></script>
-  <script defer src="assets/terminal.js"></script>
+  <script defer src="assets/finder.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -52,20 +52,49 @@
           </div>
         </div>
 
-        <section class="sh" id="shell" aria-labelledby="sh-title">
-          <h2 class="sh__title" id="sh-title">Explore by command</h2>
-          <div class="sh__out" id="sh-out" role="log" aria-label="Terminal output" tabindex="0"></div>
-          <form class="sh__form" id="sh-form">
-            <label class="sh__sign" for="sh-in"><span class="sr">Type a command</span><span aria-hidden="true">~ $</span></label>
-            <input class="sh__in" id="sh-in" type="text" placeholder="type a command" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="120">
-          </form>
-          <div class="sh__keys" role="group" aria-label="Commands to try">
-            <button type="button" data-cmd="projects">projects</button>
-            <button type="button" data-cmd="skills">skills</button>
-            <button type="button" data-cmd="scan">scan</button>
-            <button type="button" data-cmd="ls">ls</button>
-            <button type="button" data-cmd="contact">contact</button>
-            <button type="button" data-cmd="help">help</button>
+        <section class="finder" aria-labelledby="finder-title">
+          <h2 class="sr" id="finder-title">Search this site</h2>
+          <div class="finder__bar">
+            <svg class="finder__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13zM15.5 15.5L20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <label class="sr" for="finder-in">Search projects, skills and contact details</label>
+            <input class="finder__in" id="finder-in" type="search" placeholder="Try Figma, Java or resume" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="go" maxlength="60">
+            <kbd class="finder__key" id="finder-key" aria-hidden="true">Ctrl K</kbd>
+          </div>
+          <p class="sr" id="finder-status" role="status"></p>
+          <div class="finder__list" id="finder-list">
+            <div class="finder__group finder__group--design">
+              <h3 class="finder__head">Design</h3>
+              <ul>
+              <li class="hit" data-find="sawi ised government ux ui research figma html prototype usability accessibility wcag"><a class="hit__go" href="projects/projects.html"><span class="hit__name">Spectrum auctions redesign</span><span class="hit__note">Case study, tested with 20 people</span></a></li>
+              <li class="hit" data-find="work job experience sawi broadcast decoe site data upload qa nvda clearance"><a class="hit__go" href="#experience"><span class="hit__name">Student UX/UI Designer</span><span class="hit__note">ISED, January 2025 to now</span></a></li>
+              </ul>
+            </div>
+            <div class="finder__group finder__group--code">
+              <h3 class="finder__head">Code</h3>
+              <ul>
+              <li class="hit" data-find="javascript html apps script web app project"><a class="hit__go" href="#timesheet"><span class="hit__name">Timesheet tracker</span><span class="hit__note">No-login shift logger for Google Sheets</span></a></li>
+              <li class="hit" data-find="postgresql sql database web app project"><a class="hit__go" href="#sales"><span class="hit__name">Sales tracker</span><span class="hit__note">Family sales, stock and profit</span></a></li>
+              <li class="hit" data-find="java sql database project code hotelsrus"><a class="hit__go" href="https://github.com/RishiSingla04/HotelsRUs"><span class="hit__name">Hotel booking app</span><span class="hit__note">Java and PostgreSQL, on GitHub</span></a></li>
+              <li class="hit" data-find="design build test html css postgresql nvda wcag accessibility"><a class="hit__go" href="#about"><span class="hit__name">Skills</span><span class="hit__note">Figma, JavaScript, Java, Python, SQL</span></a></li>
+              </ul>
+            </div>
+            <div class="finder__group finder__group--secure">
+              <h3 class="finder__head">Security</h3>
+              <ul>
+              <li class="hit hit--js" data-find="scan cyber security cookies https csp tracking"><button type="button" class="hit__go" data-do="scan" aria-expanded="false"><span class="hit__name">Check this page</span><span class="hit__note">Run a live security and privacy check</span></button></li>
+              <li class="hit hit--js" data-find="secret flag hidden ctf puzzle" data-hidden hidden><button type="button" class="hit__go" data-do="secret" aria-expanded="false"><span class="hit__name">A hidden entry</span><span class="hit__note">Nice find. Open it</span></button></li>
+              </ul>
+            </div>
+            <div class="finder__group finder__group--plain">
+              <h3 class="finder__head">Get in touch</h3>
+              <ul>
+              <li class="hit" data-find="cv hire download"><a class="hit__go" href="Rishi's%20Resume.pdf"><span class="hit__name">Resume</span><span class="hit__note">PDF</span></a></li>
+              <li class="hit hit--js" data-find="contact hire message"><button type="button" class="hit__go" data-do="copy"><span class="hit__name">Copy my email</span><span class="hit__note">Rs.Rishi.Singla@gmail.com</span></button></li>
+              <li class="hit" data-find="contact hire social"><a class="hit__go" href="https://www.linkedin.com/in/rs-rishi-singla"><span class="hit__name">LinkedIn</span><span class="hit__note">rs-rishi-singla</span></a></li>
+              <li class="hit" data-find="code contact repo"><a class="hit__go" href="https://github.com/RishiSingla04"><span class="hit__name">GitHub</span><span class="hit__note">RishiSingla04</span></a></li>
+              </ul>
+            </div>
+            <p class="finder__none" id="finder-none" hidden>Nothing matches that. Try a skill or a project type.</p>
           </div>
         </section>
       </div>
@@ -118,12 +147,12 @@
 
       <h3 class="subhead"><span class="md" aria-hidden="true">###</span> Also built</h3>
       <ul class="repos">
-        <li class="repo">
+        <li class="repo" id="timesheet">
           <h4 class="repo__name">timesheet-tracker</h4>
           <p class="repo__what">A no-login web app for someone who finds spreadsheets hard. They tap in their shifts, and it writes them into an existing Google Sheet in the exact table layout they already print.</p>
           <p class="repo__stack"><span class="lang lang--js">JavaScript</span><span class="lang lang--gas">Apps Script</span></p>
         </li>
-        <li class="repo">
+        <li class="repo" id="sales">
           <h4 class="repo__name">sales-tracker</h4>
           <p class="repo__what">A shared web app for my family to record sales, track stock and profit, export to CSV and chart results over time.</p>
           <p class="repo__stack"><span class="lang lang--sql">PostgreSQL</span></p>
