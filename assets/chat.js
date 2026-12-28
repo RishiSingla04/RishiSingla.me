@@ -46,7 +46,6 @@
     built: "What have you built?",
     skills: "What do you work with?",
     looking: "What roles are you looking for?",
-    secure: "Is this page secure?",
     contact: "How do I reach you?",
     decode: "Decode it",
   };
@@ -55,7 +54,7 @@
   const TOPICS = [
     { keys: "decode", say: () => { const f = p(atob("ZmxhZ3tnb29kLXNlY3VyaXR5LWlzLWdvb2QtdXh9")); f.className = "is-pass"; return [f, p("You found the flag. Put it in the subject line when you email me.")]; }, next: ["contact"] },
     { keys: "secret flag hidden ctf puzzle", say: () => [p("ZmxhZ3tnb29kLXNlY3VyaXR5LWlzLWdvb2QtdXh9"), p("That's encoded, not encrypted, so anyone can read it.")], next: ["decode"] },
-    { keys: "ai bot chatbot chatgpt claude gpt human robot llm scripted", say: () => [p("There's no AI here. Your question is matched to answers written in advance, inside your browser. It can't make things up, and nothing you type is sent anywhere.")], next: ["secure", "built"] },
+    { keys: "ai bot chatbot chatgpt claude gpt human robot llm scripted", say: () => [p("There's no AI here. Your question is matched to answers written in advance, inside your browser. It can't make things up, and nothing you type is sent anywhere.")], next: ["design", "built"] },
     { keys: "clearance", say: () => [p("I hold Secret-level security clearance from my work at ISED.")], next: ["looking", "contact"] },
     // specific skills, each with where it was used
     { keys: "java", say: () => [p("Yes. I used Java for a hotel booking app with separate customer and admin interfaces."), cards(HOTEL)], next: ["built", "skills"] },
@@ -64,7 +63,7 @@
     { keys: "python", say: () => [p("Yes, for coursework and side projects."), cards(GITHUB)], next: ["built", "skills"] },
     { keys: "html css", say: () => [p("Yes. I built 4 HTML prototypes for the Spectrum auctions redesign."), cards(SAWI)], next: ["design", "built"] },
     { keys: "figma", say: () => [p("Yes. I made more than 50 Figma screens for the Spectrum auctions redesign."), cards(SAWI)], next: ["design", "skills"] },
-    { keys: "accessibility accessible a11y wcag nvda screenreader disability", say: () => [p("I design and test to WCAG 2.2 AA. At ISED I tested a certificate renewal form with the NVDA screen reader and keyboard."), cards(JOBS)], next: ["design", "secure"] },
+    { keys: "accessibility accessible a11y wcag nvda screenreader disability", say: () => [p("I design and test to WCAG 2.2 AA. At ISED I tested a certificate renewal form with the NVDA screen reader and keyboard."), cards(JOBS)], next: ["design", "skills"] },
     // broader topics
     { keys: "design designed designer ux ui sawi spectrum auction case prototype research usability portfolio", say: () => [p("My main case study is the Spectrum auctions website at ISED. I helped restructure it, prototype it in HTML and test it with 20 people."), cards(SAWI, ["Other ISED work", "A renewal form and an upload flow", "#experience"])], next: ["built", "skills"] },
     { keys: "build built project app code coded coding program timesheet sale hotel tracker developer dev software", say: () => [p("Here are three. Each one started with a specific person or problem."), cards(TIME, SALES, HOTEL)], next: ["skills", "design"] },
@@ -127,5 +126,5 @@
     const text = input.value.trim();
     if (text) { input.value = ""; ask(text); }
   });
-  log.append(chips(["design", "built", "skills", "looking", "secure"]));
+  log.append(chips(["design", "built", "skills", "looking", "contact"]));
 })();
