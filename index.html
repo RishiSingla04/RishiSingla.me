@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="assets/site.css">
   <script defer src="assets/compare.js"></script>
   <script defer src="assets/page.js"></script>
+  <script defer src="assets/terminal.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -51,65 +52,22 @@
           </div>
         </div>
 
-        <div class="lens" data-lens>
-          <h2 class="lens__title" id="lens-title">One sign-in form, seen three ways</h2>
-          <div class="lens__tabs" role="tablist" aria-labelledby="lens-title">
-            <button type="button" role="tab" id="t-design" aria-controls="p-design" aria-selected="true" class="lens__tab lens__tab--design">Design</button>
-            <button type="button" role="tab" id="t-code" aria-controls="p-code" aria-selected="false" class="lens__tab lens__tab--code">Code</button>
-            <button type="button" role="tab" id="t-secure" aria-controls="p-secure" aria-selected="false" class="lens__tab lens__tab--secure">Security</button>
+        <section class="sh" id="shell" aria-labelledby="sh-title">
+          <h2 class="sh__title" id="sh-title">Explore by command</h2>
+          <div class="sh__out" id="sh-out" role="log" aria-label="Terminal output" tabindex="0"></div>
+          <form class="sh__form" id="sh-form">
+            <label class="sh__sign" for="sh-in"><span class="sr">Type a command</span><span aria-hidden="true">~ $</span></label>
+            <input class="sh__in" id="sh-in" type="text" placeholder="type a command" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="120">
+          </form>
+          <div class="sh__keys" role="group" aria-label="Commands to try">
+            <button type="button" data-cmd="projects">projects</button>
+            <button type="button" data-cmd="skills">skills</button>
+            <button type="button" data-cmd="scan">scan</button>
+            <button type="button" data-cmd="ls">ls</button>
+            <button type="button" data-cmd="contact">contact</button>
+            <button type="button" data-cmd="help">help</button>
           </div>
-          <div class="lens__panels">
-          <div role="tabpanel" id="p-design" aria-labelledby="t-design" class="lens__panel lens__panel--design">
-            <div class="mock" aria-hidden="true">
-              <div class="mock__field"><span>Email</span><i>sam@example.com</i></div>
-              <div class="mock__field mock__field--bad"><span>Password</span><i>••••••••••</i></div>
-              <p class="mock__error">Email or password doesn't match. Try again or reset your password.</p>
-              <div class="mock__btn mock__btn--main">Sign in</div>
-              <div class="mock__btn mock__btn--key">Use a passkey instead</div>
-              <b class="spec spec--h">48</b>
-            </div>
-            <ul class="notes">
-              <li>Labels stay visible while you type.</li>
-              <li>Both buttons are 48 px tall, easy to hit with a thumb.</li>
-              <li>The error says what to do next.</li>
-            </ul>
-          </div>
-          <div role="tabpanel" id="p-code" aria-labelledby="t-code" class="lens__panel lens__panel--code">
-            <pre class="code" tabindex="0" aria-label="HTML for the sign-in form"><code><span class="op">&lt;</span><span class="kw">label</span> <span class="fn">for</span>=<span class="str">"email"</span><span class="op">&gt;</span>Email<span class="op">&lt;/</span><span class="kw">label</span><span class="op">&gt;</span>
-<span class="op">&lt;</span><span class="kw">input</span> <span class="fn">id</span>=<span class="str">"email"</span> <span class="fn">type</span>=<span class="str">"email"</span>
-  <span class="fn">autocomplete</span>=<span class="str">"username webauthn"</span><span class="op">&gt;</span>
-
-<span class="op">&lt;</span><span class="kw">label</span> <span class="fn">for</span>=<span class="str">"pw"</span><span class="op">&gt;</span>Password<span class="op">&lt;/</span><span class="kw">label</span><span class="op">&gt;</span>
-<span class="op">&lt;</span><span class="kw">input</span> <span class="fn">id</span>=<span class="str">"pw"</span> <span class="fn">type</span>=<span class="str">"password"</span>
-  <span class="fn">autocomplete</span>=<span class="str">"current-password"</span>
-  <span class="fn">aria-invalid</span>=<span class="str">"true"</span>
-  <span class="fn">aria-describedby</span>=<span class="str">"error"</span><span class="op">&gt;</span>
-
-<span class="op">&lt;</span><span class="kw">p</span> <span class="fn">id</span>=<span class="str">"error"</span> <span class="fn">role</span>=<span class="str">"alert"</span><span class="op">&gt;</span>
-  Email or password doesn't match.
-<span class="op">&lt;/</span><span class="kw">p</span><span class="op">&gt;</span></code></pre>
-            <ul class="notes">
-              <li>Password managers can fill both fields.</li>
-              <li>Screen readers announce the error when it appears.</li>
-            </ul>
-          </div>
-          <div role="tabpanel" id="p-secure" aria-labelledby="t-secure" class="lens__panel lens__panel--secure">
-            <div class="mock" aria-hidden="true">
-              <div class="mock__field"><span>Email</span><i>sam@example.com</i></div>
-              <div class="mock__field mock__field--bad"><span>Password</span><i>••••••••••</i></div>
-              <p class="mock__error">Email or password doesn't match. Try again or reset your password.</p>
-              <div class="mock__btn mock__btn--main">Sign in</div>
-              <div class="mock__btn mock__btn--key">Use a passkey instead</div>
-              <b class="pin pin--1">1</b><b class="pin pin--2">2</b><b class="pin pin--3">3</b>
-            </div>
-            <ol class="notes notes--num">
-              <li>The error never says which field was wrong, so nobody can test which accounts exist.</li>
-              <li>Repeated failures slow the form down, which stops guessing without locking people out.</li>
-              <li>A passkey only works on the real site, so a fake one can't steal it.</li>
-            </ol>
-          </div>
-          </div>
-        </div>
+        </section>
       </div>
     </section>
 
