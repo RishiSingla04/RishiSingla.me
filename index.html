@@ -19,6 +19,7 @@
   <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/compare.js"></script>
   <script defer src="assets/page.js"></script>
   <script defer src="assets/chat.js"></script>
 </head>
@@ -83,13 +84,25 @@
       <h2 id="work-title" class="section-title"><span class="md" aria-hidden="true">##</span> Selected work</h2>
 
       <article class="case">
-        <figure class="compare">
+        <figure class="compare" data-compare>
           <div class="window">
             <div class="window__bar" aria-hidden="true">
               <span class="window__path">Spectrum auctions, canada.ca</span>
             </div>
-            <img src="Images/SAWI.png" width="1916" height="1020" alt="The Spectrum auctions landing page, with breadcrumb links above a wide banner photo of mountains and a city skyline.">
+            <div class="compare__stage">
+              <img class="compare__img" src="Images/sawi-after.png" width="1225" height="850" alt="After: a landing page with a banner, three cards for the auction list, publications and how auctions work, and a column of the latest publications." loading="lazy">
+              <div class="compare__before">
+                <img class="compare__img" src="Images/sawi-before.png" width="1225" height="850" alt="Before: a single page made up of one long list of text links to auctions and documents." loading="lazy">
+              </div>
+              <span class="compare__tag compare__tag--before" aria-hidden="true">before</span>
+              <span class="compare__tag compare__tag--after" aria-hidden="true">after</span>
+              <div class="compare__handle" aria-hidden="true">
+                <svg class="compare__grip" viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <input class="compare__range" type="range" min="0" max="100" value="50" step="1" aria-label="Compare before and after. Left shows more of the original page, right shows more of the redesign.">
+            </div>
           </div>
+          <figcaption class="compare__caption">The page in January 2025 and the redesign that is live today. Drag the handle, or use the arrow keys.</figcaption>
         </figure>
 
         <div class="case__text">
