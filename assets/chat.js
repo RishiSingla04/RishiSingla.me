@@ -59,9 +59,10 @@
     // specific skills, each with where it was used
     { keys: "java", say: () => [p("Yes. I used Java for a hotel booking app with separate customer and admin interfaces."), cards(HOTEL)], next: ["built", "skills"] },
     { keys: "javascript js", say: () => [p("Yes. The timesheet tracker is JavaScript, and so is this chat."), cards(TIME)], next: ["built", "skills"] },
-    { keys: "sql postgres postgresql database", say: () => [p("Yes, mostly PostgreSQL. On the hotel booking app, schema changes and indexing cut data retrieval time by 20%."), cards(HOTEL, SALES)], next: ["built", "skills"] },
+    { keys: "sql postgres postgresql database", say: () => [p("Yes, mostly PostgreSQL. On the hotel booking app, schema changes and indexing cut data retrieval time by 20%."), cards(HOTEL)], next: ["built", "skills"] },
+    { keys: "firebase", say: () => [p("Yes. My family's sales tracker stores its data in Firebase."), cards(SALES)], next: ["built", "skills"] },
     { keys: "python", say: () => [p("Yes, for coursework and side projects."), cards(GITHUB)], next: ["built", "skills"] },
-    { keys: "html css", say: () => [p("Yes. I built 4 HTML prototypes for the Spectrum auctions redesign."), cards(SAWI)], next: ["design", "built"] },
+    { keys: "html css", say: () => [p("Yes. I worked on the HTML prototype for the Spectrum auctions redesign, which went through 4 rounds of changes."), cards(SAWI)], next: ["design", "built"] },
     { keys: "figma", say: () => [p("Yes. I made more than 50 Figma screens for the Spectrum auctions redesign."), cards(SAWI)], next: ["design", "skills"] },
     { keys: "accessibility accessible a11y wcag nvda screenreader disability", say: () => [p("I design and test to WCAG 2.2 AA. At ISED I tested a certificate renewal form with the NVDA screen reader and keyboard."), cards(JOBS)], next: ["design", "skills"] },
     // broader topics

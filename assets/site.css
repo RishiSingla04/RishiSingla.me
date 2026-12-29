@@ -141,7 +141,7 @@ a:hover { color: var(--code); }
 .repo__what { flex: 1; }
 .repo__stack { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; color: var(--muted); font-size: var(--small); }
 .lang::before { content: ""; display: inline-block; width: 0.65rem; height: 0.65rem; margin-right: 0.45rem; border-radius: 50%; background: var(--dot, var(--muted)); }
-.lang--js { --dot: #e8c547; } .lang--gas { --dot: #4f8df5; } .lang--sql { --dot: #4a90b8; } .lang--java { --dot: #c98436; } .lang--3d { --dot: #2ba6a0; } .lang--fig { --dot: #e5603c; }
+.lang--js { --dot: #e8c547; } .lang--fb { --dot: #f5a623; } .lang--gas { --dot: #4f8df5; } .lang--sql { --dot: #4a90b8; } .lang--java { --dot: #c98436; } .lang--3d { --dot: #2ba6a0; } .lang--fig { --dot: #e5603c; }
 
 /* experience, drawn as a commit graph */
 .commit { position: relative; padding: 0 0 2.5rem 2.25rem; }
