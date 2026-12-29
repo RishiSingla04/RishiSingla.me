@@ -77,6 +77,21 @@
       <figcaption class="compare__caption">The page in January 2025 and the redesign that is live today. Drag the handle, or use the arrow keys.</figcaption>
     </figure>
 
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 class="toc__title" id="toc-title">On this page</h2>
+      <ul class="toc__list">
+        <li><a href="#problem">The problem</a></li>
+        <li><a href="#limits">Who it's for, and the limits</a></li>
+        <li><a href="#structure">Structure</a></li>
+        <li><a href="#names">Naming</a></li>
+        <li><a href="#layout">Tabs or one page</a></li>
+        <li><a href="#documents">Finding a document</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#testing">Testing</a></li>
+        <li><a href="#results">Results</a></li>
+      </ul>
+    </nav>
+
     <section class="study__section" aria-labelledby="problem">
       <h2 class="section-title" id="problem">People couldn't tell where to look</h2>
       <div class="study__split">
@@ -95,6 +110,17 @@
           <figcaption class="compare__caption">Further down the old page. One date label was still in French on the English version.</figcaption>
         </figure>
       </div>
+    </section>
+
+    <section class="study__section" aria-labelledby="limits">
+      <h2 class="section-title" id="limits">Two audiences, four limits</h2>
+      <p class="study__lead">The page had to work for people applying to an auction and for anyone in the public who wanted to understand one. Our question was: how might we help both find what they need faster, with fewer mistakes, and feel sure about the next step?</p>
+      <dl class="limits">
+        <div><dt>canada.ca design system</dt><dd>Every page had to look and behave like the rest of the government's site, so we solved problems with structure and wording, not new visual styles.</dd></div>
+        <div><dt>English and French</dt><dd>Everything had to work in both languages. Our prototype could switch between them.</dd></div>
+        <div><dt>Legal and policy wording</dt><dd>These pages describe binding rules, which limited how far we could simplify the language.</dd></div>
+        <div><dt>The web platform</dt><dd>The design had to be something the existing publishing system could actually produce.</dd></div>
+      </dl>
     </section>
 
     <section class="study__section" aria-labelledby="structure">
@@ -140,6 +166,53 @@
       </figure>
     </section>
 
+    <section class="study__section" aria-labelledby="layout">
+      <h2 class="section-title" id="layout">We built it with tabs, then took them out</h2>
+      <p class="study__lead">Each auction has its own page of results, bidding data, applicants, dates and documents. We prototyped two layouts for it using the 3800 MHz auction.</p>
+      <div class="options">
+        <figure class="option">
+          <div class="wire" aria-hidden="true">
+            <b class="wire__h">Auction of 3800 MHz</b>
+            <div class="wire__tabs"><i class="on">Auction results</i><i>Key dates</i><i>Documents</i></div>
+            <div class="wire__box">Results, bidding data, applicants</div>
+            <div class="wire__box wire__box--off">Key dates and documents, hidden until you click</div>
+          </div>
+          <figcaption><h3>Tabs</h3><p>Shorter page, but part of the content is out of sight. You have to guess which tab holds your answer.</p></figcaption>
+        </figure>
+        <figure class="option option--picked">
+          <div class="wire" aria-hidden="true">
+            <b class="wire__h">Auction of 3800 MHz</b>
+            <div class="wire__box">Summary table</div>
+            <div class="wire__box">Final results</div>
+            <div class="wire__box">Bidding data</div>
+            <div class="wire__box">Applicants</div>
+            <div class="wire__box">Table of key dates</div>
+            <div class="wire__box">Documents</div>
+          </div>
+          <figcaption><h3>One page <span class="option__tag">what we chose</span></h3><p>Longer, but everything is visible at all times. A summary comes first, and clear headings do the job of the tabs.</p></figcaption>
+        </figure>
+      </div>
+      <p class="study__after">Hiding content was the problem we had set out to fix, so tabs would have brought it back in a neater form. Keeping everything on the page also fit canada.ca and accessibility guidance better. The cost is more scrolling, which the summary at the top helps with.</p>
+    </section>
+
+    <section class="study__section" aria-labelledby="documents">
+      <h2 class="section-title" id="documents">From a nested list to filters</h2>
+      <p class="study__lead">Documents were hard to find on the old page. Consultations, comments, notices and results sat in one nested list, so you had to know a document's official name to spot it.</p>
+      <div class="study__split study__split--top">
+        <div class="study__text">
+          <p>We gathered 78 publications, going back to 2001, and sorted them into 12 types such as consultation, decision, results and map. In the prototype, people could then filter by the type of document, by auction, or by both.</p>
+          <p>That turns "What is it called?" into two questions people can answer: "What kind of document is it?" and "Which auction is it about?"</p>
+        </div>
+        <div class="filters" aria-hidden="true">
+          <b>Filter by</b>
+          <p>Document type</p>
+          <ul><li class="on">Results</li><li>Consultation</li><li>Decision</li><li>Applicants</li><li>Map</li></ul>
+          <p>Auction</p>
+          <ul><li class="on">3800 MHz</li><li>3500 MHz</li><li>600 MHz</li></ul>
+        </div>
+      </div>
+    </section>
+
     <section class="study__section" aria-labelledby="process">
       <h2 class="section-title" id="process">One prototype, four rounds of changes</h2>
       <ol class="log">
@@ -171,16 +244,37 @@
       </ol>
     </section>
 
+    <section class="study__section" aria-labelledby="testing">
+      <h2 class="section-title" id="testing">Our first test questions were the problem</h2>
+      <p class="study__lead">We ran usability tests with 20 people from the general public. Each did five tasks that took them through every page we had designed.</p>
+      <div class="study__split study__split--top">
+        <div class="study__text">
+          <h3>What we asked people to find</h3>
+          <ul class="study__list">
+            <li>Information about a specific auction</li>
+            <li>How the auction process works</li>
+            <li>A particular document from a particular auction</li>
+          </ul>
+          <p>The prototype kept people on track. If someone clicked a link that led out of it, a message told them and kept them on the page.</p>
+        </div>
+        <div class="study__text">
+          <h3>What we learned</h3>
+          <p>When people got stuck, it was usually on our questions and not on the site. Some tasks used spectrum terms that most people have never heard, so we were testing their vocabulary instead of our design.</p>
+          <p>We added a questionnaire to find people with spectrum experience, so we could also test with people who already knew the terms.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="study__section" aria-labelledby="results">
       <h2 class="section-title" id="results">What came of it</h2>
       <div class="study__split">
         <div class="study__text">
           <h3>The result</h3>
-          <p>Four pages replaced one, and the public uses them today. In testing, people found their way around more quickly and were less confused about what to do next. Those were early signs from 20 sessions, not a measured comparison with the old page.</p>
+          <p>Four pages replaced one, and they are live on canada.ca today. We also updated the pages they link to. In testing, the structure held up: the trouble people had came mostly from how we worded the tasks, not from finding their way around.</p>
         </div>
         <div class="study__text">
           <h3>What I'd do differently</h3>
-          <p>I'd time the same tasks on the old page before changing anything, so we could prove the improvement with numbers. I'd also test on phones earlier, and with more people who use assistive technology every day.</p>
+          <p>I'd try the test questions on two or three people before running the full study, which would have caught the wording problem early. I'd also time the same tasks on the old page first, test on phones sooner, and include more people who use assistive technology every day.</p>
         </div>
       </div>
     </section>
