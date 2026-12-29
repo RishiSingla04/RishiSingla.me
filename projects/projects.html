@@ -1,337 +1,202 @@
-<!DOCTYPE html>
-<html class="no-js" lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-    <!-- Basic -->
-    <meta charset="utf-8">
-    <title>SAWI Case Study — Rishi Singla</title>
-    <meta name="description" content="UX/UI case study: Spectrum Auctions Website Improvement (SAWI) — research, accessibility, prototyping, and usability validation.">
-    <meta name="author" content="Rishi Singla">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <link rel="stylesheet" href="../css/styles.css">
-    <link rel="stylesheet" href="../css/vendor.css">
-    <script defer src="../js/vendor/fontawesome/all.min.js"></script>
-
-    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="../Images/Memoji.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="../Images/Memoji.png">
-    <link rel="manifest" href="../site.webmanifest">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spectrum auctions redesign — Rishi Singla</title>
+  <meta name="description" content="Case study: turning one long page of links into four clear pages on canada.ca. Research, content design, prototyping and usability testing with 20 people.">
+  <meta name="author" content="Rishi Singla">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:title" content="Spectrum auctions redesign — Rishi Singla">
+  <meta property="og:description" content="Turning one long page of links into four clear pages, now live on canada.ca.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://rishisingla.me/projects/projects.html">
+  <meta property="og:image" content="https://rishisingla.me/Images/sawi-after.png">
+  <link rel="icon" type="image/png" href="../Images/Memoji.png">
+  <link rel="preload" href="../assets/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/compare.js"></script>
+  <script defer src="../assets/page.js"></script>
 </head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<body id="top" class="ss-preload case-study-page">
+  <header class="tabs">
+    <nav aria-label="Main">
+      <ul class="tabs__list">
+        <li><a class="tab" href="../index.html">home</a></li>
+        <li><a class="tab" href="../index.html#work">work<span class="ext">.md</span></a></li>
+        <li><a class="tab" href="../index.html#about">about<span class="ext">.json</span></a></li>
+        <li><a class="tab" href="../Rishi's%20Resume.pdf">resume<span class="ext">.pdf</span></a></li>
+      </ul>
+    </nav>
+    <button type="button" class="theme" id="theme-toggle">Light theme</button>
+  </header>
 
-    <div id="preloader">
-        <div id="loader"></div>
-    </div>
-
-    <header class="s-header">
-        <div class="row s-header__nav-wrap">
-            <nav class="s-header__nav" aria-label="Case study">
-                <ul>
-                    <li><a class="smoothscroll" href="../index.html">Home</a></li>
-                    <li class="current"><a class="smoothscroll" href="#hero">SAWI</a></li>
-                    <li><a class="smoothscroll" href="#project-overview">Overview</a></li>
-                    <li><a class="smoothscroll" href="#process">UX/UI Process</a></li>
-                </ul>
-            </nav>
+  <main id="main" class="study">
+    <header class="study__head">
+      <p class="case__org">Innovation, Science and Economic Development Canada (ISED)</p>
+      <h1 class="study__title">Turning one long page of links into four clear ones</h1>
+      <div class="study__intro">
+        <div>
+          <p class="hero__lede">The Government of Canada auctions the airwaves that phone companies run on. The page explaining those auctions was a single list of links, some more than ten years old. I helped redesign it, and the new version is live on canada.ca.</p>
+          <p class="case__links">
+            <a class="btn btn--solid" href="https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/spectrum-allocation/spectrum-auctions">See it live</a>
+          </p>
         </div>
-
-        <a class="s-header__menu-toggle" href="#0" title="Menu">
-            <span class="s-header__menu-icon"></span>
-        </a>
+        <dl class="json" aria-label="Project facts">
+          <div><dt>role</dt><dd class="str">Student UX/UI designer</dd></div>
+          <div><dt>team</dt><dd class="num">6</dd></div>
+          <div><dt>timeline</dt><dd class="str">Jan to Sep 2025</dd></div>
+          <div><dt>tested</dt><dd class="str">20 people</dd></div>
+          <div><dt>tools</dt><dd class="str">Figma, HTML/CSS, Userlytics, Miro, NVDA</dd></div>
+        </dl>
+      </div>
     </header>
 
-    <section id="hero" class="s-hero target-section">
-        <div class="s-hero__bg rellax" data-rellax-speed="-7"></div>
-
-        <div class="row s-hero__content">
-            <div class="column">
-                <div class="s-hero__content-about">
-                    <h1>Spectrum Auctions Website Improvement (SAWI) Project</h1>
-                    <h3>
-                        End-to-end UX/UI case study focused on research, accessibility, prototyping, and usability validation.
-                    </h3>
-                </div>
-            </div>
+    <figure class="compare" data-compare>
+      <div class="window">
+        <div class="window__bar" aria-hidden="true"><span class="window__path">Spectrum auctions, canada.ca</span></div>
+        <div class="compare__stage">
+          <img class="compare__img" src="../Images/sawi-after.png" width="1225" height="850" alt="After: a landing page with a banner, three cards for the auction list, publications and how auctions work, and a column of the latest publications.">
+          <div class="compare__before">
+            <img class="compare__img" src="../Images/sawi-before.png" width="1225" height="850" alt="Before: a single page made up of one long list of text links to auctions and documents.">
+          </div>
+          <span class="compare__tag compare__tag--before" aria-hidden="true">before</span>
+          <span class="compare__tag compare__tag--after" aria-hidden="true">after</span>
+          <div class="compare__handle" aria-hidden="true">
+            <svg class="compare__grip" viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <input class="compare__range" type="range" min="0" max="100" value="50" step="1" aria-label="Compare before and after. Left shows more of the original page, right shows more of the redesign.">
         </div>
+      </div>
+      <figcaption class="compare__caption">The page in January 2025 and the redesign that is live today. Drag the handle, or use the arrow keys.</figcaption>
+    </figure>
 
-        <div class="s-hero__scroll">
-            <a href="#project-overview" class="s-hero__scroll-link smoothscroll">
-                <span class="scroll-arrow" aria-hidden="true">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);"><path d="M18.707 12.707L17.293 11.293 13 15.586 13 6 11 6 11 15.586 6.707 11.293 5.293 12.707 12 19.414z"></path></svg>
-                </span>
-                <span class="scroll-text">Scroll Down</span>
-            </a>
+    <section class="study__section" aria-labelledby="problem">
+      <h2 class="section-title" id="problem">People couldn't tell where to look</h2>
+      <div class="study__split">
+        <div class="study__text">
+          <p>We interviewed internal stakeholders and reviewed more than 30 older documents. The same five problems kept coming up:</p>
+          <ul class="study__list">
+            <li>Important information was buried in long blocks.</li>
+            <li>It took too many steps to get from an auction to its documents.</li>
+            <li>The same thing had different names on different pages.</li>
+            <li>Staff kept answering the same questions about how auctions work.</li>
+            <li>Keyboard and screen reader users had a harder time getting around.</li>
+          </ul>
         </div>
+        <figure class="study__fig">
+          <div class="window"><img src="../Images/sawi-old-links.png" width="966" height="634" alt="Part of the old page: a dense list of nested links to consultations, notices and tables, with grey and yellow date labels. One label on this English page is in French." loading="lazy"></div>
+          <figcaption class="compare__caption">Further down the old page. One date label was still in French on the English version.</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section id="project-overview" class="s-about target-section">
-        <div class="row">
-            <div class="column large-3 tab-12" aria-hidden="true"></div>
-            <div class="column large-9 tab-12 s-about__content">
-                <h3>Project Overview</h3>
-                <ul class="case-overview-list">
-                    <li><span>Client:</span> Spectrum and Telecommunications Sector (Government of Canada).</li>
-                    <li><span>Challenge:</span> The existing spectrum auction journey was difficult to navigate for public applicants and internal teams, with dense information and inconsistent task flow.</li>
-                    <li><span>Goal:</span> Redesign the experience to improve clarity, reduce user friction, and meet WCAG 2.2 AA accessibility requirements.</li>
-                </ul>
-                <p class="case-overview-text">
-                    The project was delivered through a structured UX process that combined stakeholder collaboration,
-                    evidence-based design decisions, and iterative testing. The final direction improved wayfinding,
-                    content comprehension, and task completion confidence across the auction workflow.
-                </p>
-                <p class="case-hmw">
-                    How might we design a spectrum auction experience that helps users find critical information faster,
-                    complete tasks with fewer errors, and feel confident at every step of the process?
-                </p>
-
-                <hr>
-
-                <div class="row s-about__content-bottom case-snapshot">
-                    <div class="column large-12 tab-12">
-                        <div class="case-card">
-                            <h3>Case Study Snapshot</h3>
-                            <ul class="case-meta-list">
-                                <li><span>Role</span><p>Student Designer</p></li>
-                                <li><span>Timeline</span><p>Jan - Sept 2025</p></li>
-                                <li><span>Team</span><p>6 people</p></li>
-                                <li><span>Outputs</span><p>4 live pages, 50+ Figma screens, 1 HTML prototype, usability findings report</p></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="study__section" aria-labelledby="structure">
+      <h2 class="section-title" id="structure">We gave each question its own page</h2>
+      <p class="study__lead">People came to the old page for three different reasons and got the same list. We split it by what they wanted to know, then updated the pages those links led to.</p>
+      <div class="map">
+        <div class="map__side">
+          <h3 class="map__label">Before</h3>
+          <div class="map__page">
+            <b>Auctions</b>
+            <ul><li>List of auctions</li><li>What's new</li><li>About auctions</li><li>Related sites</li></ul>
+          </div>
         </div>
+        <div class="map__side">
+          <h3 class="map__label">After</h3>
+          <div class="map__page map__page--home"><b>Spectrum auctions</b><p>Pick a direction, see the latest</p></div>
+          <ul class="map__kids">
+            <li class="map__page"><b>List of spectrum auctions</b><p>Which auctions are there, and when?</p></li>
+            <li class="map__page"><b>Publications</b><p>Where is the document I need?</p></li>
+            <li class="map__page"><b>How spectrum auctions work</b><p>What happens, step by step?</p></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <section id="prototype" class="s-about target-section case-prototype-band" aria-labelledby="prototype-title">
-        <div class="row">
-            <div class="column large-12">
-                <div class="case-cta case-cta--standalone">
-                    <h4 id="prototype-title" class="case-cta__title">Interactive prototype</h4>
-                    <p class="case-cta__desc">Explore the HTML prototype used for usability testing and stakeholder reviews.</p>
-                    <a href="../SAWI/auction-landing-page.html" class="btn btn--download h-full-width">
-                        View interactive prototype
-                    </a>
-                </div>
-            </div>
-        </div>
+    <section class="study__section" aria-labelledby="names">
+      <h2 class="section-title" id="names">Shorter names, with the year first</h2>
+      <p class="study__lead">Only 2 of the 11 auctions on the old list said which year they were for. The names were also long, and nearly all of them started with the same words. We cut each one down to what makes it different and put the year in its own column.</p>
+      <figure class="diff">
+        <div class="diff__bar">list-of-auctions<span class="ext">.diff</span></div>
+        <ul class="diff__rows">
+          <li><del>Auction of spectrum licences in the 3800 MHz band</del><ins><span>2023</span> 3800 MHz</ins></li>
+          <li><del>2023 Auction of Residual Spectrum Licences</del><ins><span>2023</span> Residual: 600, 2500 and 3500 MHz</ins></li>
+          <li><del>Auction of spectrum licences in the 600 MHz band</del><ins><span>2019</span> 600 MHz</ins></li>
+          <li><del>Auction of residual spectrum licences in the 700 MHz, 2500 MHz, 2300 MHz and PCS-G Block</del><ins><span>2018</span> Residual: 700, 2300 and 2500 MHz: PCS-G</ins></li>
+          <li><del>Auction of spectrum licences for Mobile broadband services (MBS) in the 700 MHz band</del><ins><span>2014</span> 700 MHz (MBS)</ins></li>
+        </ul>
+        <figcaption class="sr">Old auction names, each followed by its new year and name.</figcaption>
+      </figure>
+      <figure class="study__fig study__fig--wide">
+        <div class="window"><img src="../Images/sawi-auction-list.png" width="966" height="672" alt="The new list of spectrum auctions: a table with a Year column and an Auction column, sort buttons on both, and a box to filter the list." loading="lazy"></div>
+        <figcaption class="compare__caption">The live list. People can sort it by year or name, or type a frequency to filter it.</figcaption>
+      </figure>
     </section>
 
-    <section class="s-resume">
-        <div id="process" class="row s-resume__section target-section">
-            <div class="column large-3 tab-12">
-                <h3 class="section-header-allcaps">Process</h3>
-            </div>
-            <div class="column large-9 tab-12">
-
-                <div class="resume-block">
-                    <div class="resume-block__header">
-                        <h4 class="h3">1. Discovery and Research</h4>
-                        <p class="resume-block__header-meta">
-                            <span>Problem Framing</span>
-                            <span class="resume-block__header-date">January 2025</span>
-                        </p>
-                    </div>
-                    <p>
-                        We started by interviewing internal stakeholders and reviewing 30+ legacy documents to map current
-                        user journeys and identify friction points in the spectrum auction experience. This phase clarified
-                        key pain points for both public users and internal teams, and defined the project goals, constraints,
-                        and success metrics.
-                    </p>
-                </div>
-
-                <div class="resume-block">
-                    <div class="resume-block__header">
-                        <h4 class="h3">2. Information Architecture and Content Design</h4>
-                        <p class="resume-block__header-meta">
-                            <span>Structure and Clarity</span>
-                            <span class="resume-block__header-date">February 2025 - March 2025</span>
-                        </p>
-                    </div>
-                    <p>
-                        Based on research insights, I reorganized navigation and page flow to make high-priority tasks easier
-                        to find and complete. I simplified labels, reduced content density, and introduced a clearer step-by-step
-                        structure so users could understand eligibility, timelines, and submission requirements with less effort.
-                    </p>
-                </div>
-
-                <div class="resume-block">
-                    <div class="resume-block__header">
-                        <h4 class="h3">3. Prototyping and Iteration</h4>
-                        <p class="resume-block__header-meta">
-                            <span>Design Validation</span>
-                            <span class="resume-block__header-date">April 2025 - July 2025</span>
-                        </p>
-                    </div>
-                    <p>
-                        I designed 50+ Figma screens and worked on a single HTML prototype that went through 4 rounds of changes to test layout, interaction patterns,
-                        and content hierarchy. Each iteration was refined using stakeholder feedback and observed user behavior,
-                        allowing the team to quickly validate decisions before implementation.
-                    </p>
-                </div>
-
-                <div class="resume-block">
-                    <div class="resume-block__header">
-                        <h4 class="h3">4. Usability Testing and Accessibility Compliance</h4>
-                        <p class="resume-block__header-meta">
-                            <span>Inclusive Experience</span>
-                            <span class="resume-block__header-date">August 2025 - September 2025</span>
-                        </p>
-                    </div>
-                    <p>
-                        I co-led usability testing with 20 participants and translated findings into targeted improvements
-                        for navigation, readability, and task completion. Accessibility checks were built into every round,
-                        including keyboard flow, screen reader behavior, and contrast verification, to ensure final outputs
-                        aligned with WCAG 2.2 AA standards.
-                    </p>
-                </div>
-
-                <div class="resume-block">
-                    <div class="resume-block__header">
-                        <h4 class="h3">5. Outcomes and Impact</h4>
-                        <p class="resume-block__header-meta">
-                            <span>Business and user value</span>
-                            <span class="resume-block__header-date">Live on canada.ca</span>
-                        </p>
-                    </div>
-                    <p>
-                        The original single page became four: a landing page, a list of auctions, publications, and a guide to how
-                        auctions work. We also updated the pages it linked to. The result is
-                        <a href="https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/spectrum-allocation/spectrum-auctions">live on canada.ca</a>. Testing showed promising early indicators: users completed primary
-                        navigation tasks faster, reported lower confusion around eligibility steps, and gave stronger
-                        confidence ratings for understanding next actions. Internal stakeholders also reported that the
-                        revised structure better supported policy communication and reduced repetitive clarification requests.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-
-        <div id="discovery" class="row s-resume__section target-section">
-            <div class="column large-3 tab-12">
-                <h3 class="section-header-allcaps">Problem Discovery</h3>
-            </div>
-            <div class="column large-9 tab-12">
-                <div class="resume-block">
-                    <div class="resume-block__header">
-                        <h4 class="h3">Key Pain Points Identified</h4>
-                        <p class="resume-block__header-meta">
-                            <span>Synthesis from interviews and journey mapping</span>
-                            <span class="resume-block__header-date">Discovery phase</span>
-                        </p>
-                    </div>
-                    <p>The discovery phase surfaced five consistent pain points:</p>
-                    <ul class="pain-points-list">
-                        <li>Important information was buried in long content blocks and hard to scan quickly.</li>
-                        <li>Users needed too many steps to move between auction stages and supporting documents.</li>
-                        <li>Terminology was inconsistent across pages, creating uncertainty and avoidable mistakes.</li>
-                        <li>Internal teams spent significant time answering recurring process questions.</li>
-                        <li>Accessibility gaps made navigation harder for keyboard and screen-reader users.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <div id="methods" class="row s-resume__section target-section">
-            <div class="column large-3 tab-12">
-                <h3 class="section-header-allcaps">Methods and Tools</h3>
-            </div>
-            <div class="column large-9 tab-12">
-                <div class="resume-block">
-                    <div class="resume-block__header">
-                        <h4 class="h3">Research and Synthesis</h4>
-                        <p class="resume-block__header-meta">
-                            <span>Understanding user and business needs</span>
-                        </p>
-                    </div>
-                    <p>
-                        Stakeholder interviews, legacy document review, and user journey mapping were used to identify friction
-                        points, align priorities, and define measurable UX goals before design work started.
-                    </p>
-                    <ul class="tool-chips">
-                        <li>Stakeholder Interviews</li>
-                        <li>Journey Mapping</li>
-                        <li>Miro Workshops</li>
-                    </ul>
-
-                    <div class="resume-block__header">
-                        <h4 class="h3">Design and Validation</h4>
-                        <p class="resume-block__header-meta">
-                            <span>Testing ideas before handoff</span>
-                        </p>
-                    </div>
-                    <p>
-                        I used Figma for wireframes and high-fidelity screens, built HTML/CSS prototypes for realistic interaction
-                        checks, and ran usability/accessibility validation (including NVDA) to ensure decisions were evidence-based.
-                    </p>
-                    <ul class="tool-chips">
-                        <li>Figma Prototyping</li>
-                        <li>HTML/CSS Test Builds</li>
-                        <li>Userlytics Sessions</li>
-                        <li>NVDA Accessibility Checks</li>
-                    </ul>
-
-                    <div class="case-toolkit-card">
-                        <h5>Core Toolkit</h5>
-                        <p>
-                            Figma, GitHub, Userlytics, Miro, HTML/CSS prototypes, NVDA, WCAG 2.2 AA checklists,
-                            and collaborative feedback sessions with stakeholders.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div id="reflection" class="row s-resume__section target-section">
-            <div class="column large-3 tab-12">
-                <h3 class="section-header-allcaps">Reflection</h3>
-            </div>
-            <div class="column large-9 tab-12">
-                <div class="resume-block">
-                    <div class="resume-block__header">
-                        <h4 class="h3">Reflection</h4>
-                        <p class="resume-block__header-meta">
-                            <span>What I learned and what I would improve</span>
-                        </p>
-                    </div>
-                    <p>
-                        This project strengthened my ability to design in policy-heavy environments where clarity and trust
-                        are as important as visual design quality. If I were continuing this work, I would expand mobile-first
-                        testing earlier, run another accessibility audit with assistive technology users, and add a metrics
-                        dashboard to monitor task completion and drop-off trends after launch.
-                    </p>
-                </div>
-            </div>
-        </div>
+    <section class="study__section" aria-labelledby="process">
+      <h2 class="section-title" id="process">One prototype, four rounds of changes</h2>
+      <ol class="log">
+        <li class="commit">
+          <p class="commit__meta">Jan 2025</p>
+          <h3 class="commit__title">Research</h3>
+          <p class="study__step">As a team, we interviewed stakeholders, reviewed 30+ documents and mapped how people moved through the old pages.</p>
+        </li>
+        <li class="commit">
+          <p class="commit__meta">Feb to Mar 2025</p>
+          <h3 class="commit__title">Structure and wording</h3>
+          <p class="study__step">I reorganized the navigation, simplified the labels and cut down the content on each page.</p>
+        </li>
+        <li class="commit">
+          <p class="commit__meta">Apr to Jul 2025</p>
+          <h3 class="commit__title">Prototype</h3>
+          <p class="study__step">I designed 50+ Figma screens, then helped build a working HTML page so we could test real links, real content and a real keyboard. We changed it four times based on what we saw.</p>
+          <p class="study__step"><a href="../SAWI/auction-landing-page.html">Open the HTML prototype we tested</a></p>
+        </li>
+        <li class="commit">
+          <p class="commit__meta">Aug to Sep 2025</p>
+          <h3 class="commit__title">Usability and accessibility testing</h3>
+          <p class="study__step">I co-led sessions with 20 participants and turned what we learned into changes. We checked keyboard use, contrast and the NVDA screen reader against WCAG 2.2 AA.</p>
+        </li>
+        <li class="commit commit--head">
+          <p class="commit__meta"><span class="commit__ref">HEAD</span> now</p>
+          <h3 class="commit__title">Live on canada.ca</h3>
+        </li>
+      </ol>
     </section>
 
-    <footer class="s-footer">
-        <div class="row">
-            <div class="column large-4 medium-6 w-1000-stack s-footer__social-block">
-                <ul class="s-footer__social">
-                    <li><a href="https://github.com/RishiSingla04"><i class="fab fa-github" aria-hidden="true"></i><span class="h-screen-reader-text">GitHub</span></a></li>
-                    <li><a href="https://www.linkedin.com/in/rs-rishi-singla"><i class="fab fa-linkedin-in" aria-hidden="true"></i><span class="h-screen-reader-text">LinkedIn</span></a></li>
-                    <li><a href="https://www.figma.com/@RishiSingla"><i class="fab fa-figma" aria-hidden="true"></i><span class="h-screen-reader-text">Figma</span></a></li>
-                </ul>
-            </div>
-
-            <div class="column large-7 medium-6 w-1000-stack ss-copyright">
-                <span>© Rishi Singla</span>
-                <span>Template by <a href="https://www.styleshout.com/">StyleShout</a></span>
-            </div>
+    <section class="study__section" aria-labelledby="results">
+      <h2 class="section-title" id="results">What came of it</h2>
+      <div class="study__split">
+        <div class="study__text">
+          <h3>The result</h3>
+          <p>Four pages replaced one, and the public uses them today. In testing, people found their way around more quickly and were less confused about what to do next. Those were early signs from 20 sessions, not a measured comparison with the old page.</p>
         </div>
-
-        <div class="ss-go-top">
-            <a class="smoothscroll" title="Back to Top" href="#top">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v2H6zm5 10v6h2v-6h5l-6-6-6 6z"/></svg>
-            </a>
+        <div class="study__text">
+          <h3>What I'd do differently</h3>
+          <p>I'd time the same tasks on the old page before changing anything, so we could prove the improvement with numbers. I'd also test on phones earlier, and with more people who use assistive technology every day.</p>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
 
-    <script src="../js/plugins.js"></script>
-    <script src="../js/main.js"></script>
-
+  <footer class="term" id="contact">
+    <div class="term__inner">
+      <h2 class="term__title">Let's talk.</h2>
+      <p class="term__mail"><a href="mailto:Rs.Rishi.Singla@gmail.com">Rs.Rishi.Singla@gmail.com</a></p>
+      <ul class="term__links">
+        <li><a href="../index.html#work">More of my work</a></li>
+        <li><a href="https://www.linkedin.com/in/rs-rishi-singla">LinkedIn</a></li>
+        <li><a href="https://github.com/RishiSingla04">GitHub</a></li>
+        <li><a href="../Rishi's%20Resume.pdf">Resume <span class="sr">(PDF)</span></a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>
